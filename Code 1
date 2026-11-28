@@ -1,0 +1,290 @@
+campaignTrail_temp.election_json = [
+    {
+        "model": "campaign_trail.election",
+        "pk": 47,
+        "fields": {
+            "year": 2026,
+            "display_year": "2026MISenateElection",
+            "summary": "It's time for the 2026 Midterm Elections! Republicans have 53-43 majority in the Senate, but it all go down with this predicted 'blue wave.' We fly to Michigan, where we have the former Health Director of Detroit, Abdul El-Sayed for the Democrats. For the Republicans, we have former Representative Mike Rogers. He has a lot to do, trying to become a Republican senator in Michigan since Spencer Abraham in 1994. Let's head in..",
+            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ71QKY40hYayNVp1ByzIKsPc444TsII4ArZMRbcsywiw&s=10",
+            "winning_electoral_vote_number": 270,
+            "advisor_url": "https://wdet.org/wp-content/uploads/2026/04/AP26098040025936-1024x683.jpg",
+            "recommended_reading": "<ul>\n<li><a href=https://www.chicagotribune.com/opinion/editorials/ct-edit-chicago-tribune-biden-endorsement-20200925-lnyxsb5qvrftnjjmj3rnzj33jy-story.html>Our Case For Joe Biden</a></li>\n<li><a href=https://nationalinterest.org/feature/case-trump-166808>The Case For Trump</a></li>\n<li><a href=https://www.npr.org/2020/11/18/935730100/how-biden-won-ramping-up-the-base-and-expanding-margins-in-the-suburbs>How Biden Won: Ramping Up The Base And Expanding Margins In The Suburbs</a></li>\n<li><a href=https://www.prospectmagazine.co.uk/politics/donald-trump-joe-biden-us-election-almost-win-votes-concede>Why Did Trump Almost Win?</a></li>\n<li><a href=https://www.hoover.org/research/no-evidence-voter-fraud-guide-statistical-claims-about-2020-election>No Evidence For Voter Fraud: A Guide To Statistical Claims About The 2020 Election</a></li>\n</ul>",
+            "has_visits": 1,
+            "no_electoral_majority_image": "../static/images/2012-no-majority.jpg",
+            "recommended_reading_enabled": true
+        }
+    }
+];
+
+campaignTrail_temp.temp_election_list = [
+    {
+        "id": 47,
+        "year": 2026,
+        "is_premium": 0,
+        "display_year": "2026MISenateElection"
+    }
+];
+
+RecReading = true;
+
+campaignTrail_temp.credits = "AkoBako91";
+
+campaignTrail_temp.global_parameter_json = [
+    {
+        "model": "campaign_trail.global_parameter",
+        "pk": 1,
+        "fields": {
+            "vote_variable": 1.125,
+            "max_swing": 0.12,
+            "start_point": 0.94,
+            "candidate_issue_weight": 10,
+            "running_mate_issue_weight": 3,
+            "issue_stance_1_max": -0.71,
+            "issue_stance_2_max": -0.3,
+            "issue_stance_3_max": -0.125,
+            "issue_stance_4_max": 0.125,
+            "issue_stance_5_max": 0.3,
+            "issue_stance_6_max": 0.71,
+            "global_variance": 0.01,
+            "state_variance": 0.005,
+            "question_count": 25,
+            "default_map_color_hex": "#C9C9C9",
+            "no_state_map_color_hex": "#999999"
+        }
+    }
+];
+
+campaignTrail_temp.candidate_json = [
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 8000,
+        "fields": {
+            "first_name": "Abdul",
+            "last_name": "El-Sayed",
+            "election": 47,
+            "party": "Democratic Party",
+            "state": "Michigan",
+            "priority": 1,
+            "description": "Buddy is an physician, epidemiologist, and public health official, so you know he's crazy about healthcare! Graduating with a Bachelors from the University of Michigan and a masters & doctorate from Oxford, he's like the cousin your parents compare you too. He was the health director of Detroit and resigned to run for Governor of the state. Though, he lost the primaries..but he wasn't done! Now, he runs for U.S. Senate, achieving the goal of first Muslim U.S. Senator, to bring Medicare for All!",
+            "color_hex": "#6d6ddf",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://fox17.com/resources/media2/1x1/4215/1440/1052x0/90/76ad7325-3b5b-41c5-85a7-2a8b8e29af5d-GettyImages2289211665.jpg",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "WTF?? YOU MANAGED TO DRAW THE POPULAR VOTE??",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 8001,
+        "fields": {
+            "first_name": "Mike",
+            "last_name": "Rogers",
+            "election": 47,
+            "party": "Republican Party",
+            "state": "Michigan",
+            "priority": 1,
+            "description": "Former army officer, former FBI agent, he's a military man! After he was done with his service, he then went into the Michigan State Senate and even became U.S representative for Michigan. He needed to reach the very top though! In 2024, he ran for Senate but lost to Democratic nominee..but he wasn't done!!! Now, he runs again and seems to stand unopposed in the primaries. Let's go Rogers..(WILLBEPLAYABLE)",
+            "color_hex": "#cc6161",
+            "secondary_color_hex": null,
+            "is_active": 1,
+            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mike-Rogers-Head-Shot-2_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 27283,
+        "fields": {
+            "first_name": "Democratic",
+            "last_name": "Party",
+            "election": 47,
+            "party": "Democratic",
+            "state": "Andrew Jackson",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#0000FF",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "data:image/png;base64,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",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "The Blues!",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 50001,
+        "fields": {
+            "first_name": "Republican",
+            "last_name": "Party",
+            "election": 47,
+            "party": "Republican",
+            "state": "Wisconsin",
+            "priority": 1,
+            "description": "<p>Put description here</p>",
+            "color_hex": "#ff7070",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Republican_Disc.svg/1280px-Republican_Disc.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+            "electoral_victory_message": "This guy wins!",
+            "electoral_loss_message": "This guy loses!",
+            "no_electoral_majority_message": "We all win?",
+            "description_as_running_mate": "The Reds!",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    }
+];
+
+campaignTrail_temp.running_mate_json = [
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 134663,
+        "fields": {
+            "candidate": 8001,
+            "running_mate": 50001
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 106016,
+        "fields": {
+            "candidate": 8000,
+            "running_mate": 27283
+        }
+    }
+];
+
+campaignTrail_temp.opponents_default_json = [
+    {
+        "election": 47,
+        "candidates": [
+            8000,
+            8001
+        ]
+    }
+];
+
+campaignTrail_temp.opponents_weighted_json = [
+    {
+        "election": 47,
+        "candidates": [
+            8000,
+            8001
+        ]
+    }
+];
+
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#0f172a",
+    "header_text_color": "#ffffff",
+    "description_background_color": "#ffffff",
+    "description_text_color": "#111827",
+    "main_color": "#bfe6ff",
+    "secondary_color": "#2563eb",
+    "ui_text_color": "#ffffff"
+};
+
+jet_data = {
+    "headerColor": "#00287E",
+    "headerTextColor": "#ffffff",
+    "windowColor": "#00205b",
+    "containerColor": "#ffffff",
+    "innerWindowColor": "#00287E",
+    "innerWindowTextColor": "#ffffff",
+    "descriptionWindowColor": "#86473F",
+    "descriptionWindowTextColor": "#ffffff",
+    "startButtonColor": "#86473F",
+    "bannerImageUrl": "https://media.discordapp.net/attachments/1297005178121355286/1576064374768926810/11271.png?ex=6b0b8fd4&is=6b0a3e54&hm=2d883dabb76112a24ad94977ca76c12dc6ed815de8c7f721a12dca0fbfcc8984&format=webp&quality=lossless&width=1024&height=666",
+    "backgroundImageUrl": "https://i0.wp.com/bridgemi.com/wp-content/uploads/2026/08/abdul-rally-scaled.jpg?fit=1200%2C800&ssl=1",
+    "gameTitle": "THE GRAND TRAIL!",
+    "customQuote": "",
+    "quoteTextColor": "#ffffff",
+    "endingTextColor": "#ffffff",
+    "modBoxTheme": {
+        "header_color": "#0f172a",
+        "header_text_color": "#ffffff",
+        "header_image_url": "",
+        "header_text_shadow": "",
+        "header_font": "",
+        "header_margin": "",
+        "description_background_color": "#ffffff",
+        "description_text_color": "#111827",
+        "main_color": "#bfe6ff",
+        "secondary_color": "#2563eb",
+        "secondary_hover_color": "",
+        "scrollbar_color": "",
+        "scrollbar_width": "",
+        "image_border": "",
+        "election_image_display": "",
+        "ui_text_color": "#ffffff"
+    }
+};
+
+//#startcode
+function applyTheme(theme) {
+    const gameHeader = document.querySelector(".game_header");
+    if (gameHeader && theme.coloring_title) {
+        gameHeader.style.backgroundColor = theme.coloring_title;
+    }
+
+    const gameWindow = document.getElementById("game_window");
+    if (gameWindow && theme.coloring_window) {
+        gameWindow.style.backgroundColor = theme.coloring_window;
+    }
+
+    const container = document.querySelector(".container");
+    if (container && theme.coloring_container) {
+        container.style.backgroundColor = theme.coloring_container;
+    }
+
+    const headerImg = document.getElementById("header");
+    if (headerImg && theme.header_image) {
+        headerImg.src = theme.header_image;
+    }
+
+    if (theme.body_background) {
+        document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundSize = "cover";
+        document.body.style.backgroundAttachment = "fixed";
+    }
+
+    const style = document.createElement("style");
+    style.textContent = `
+      #results_container { color: #ffffff; }
+      #wittyquote { color: #ffffff; }
+      .game_header h2 { color: #ffffff; }
+      .inner_window_w_desc { background-color: #00287E !important; color: #ffffff; }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #86473F !important; color: #ffffff; }
+      .campaign_trail_start_emphasis { background-color: #86473F !important; }
+    `;
+    document.head.appendChild(style);
+}
+
+corrr = "\n              <h2>THE GRAND TRAIL!</h2>\n            ";
+
+const theme = nct_stuff.themes[nct_stuff.selectedTheme];
+
+// define / override theme values
+theme.coloring_title     = "#00287E";
+theme.coloring_window    = "#00205b";
+theme.coloring_container = "#ffffff";
+theme.header_image = "https://media.discordapp.net/attachments/1297005178121355286/1576064374768926810/11271.png?ex=6b0b8fd4&is=6b0a3e54&hm=2d883dabb76112a24ad94977ca76c12dc6ed815de8c7f721a12dca0fbfcc8984&format=webp&quality=lossless&width=1024&height=666";
+theme.body_background = "https://i0.wp.com/bridgemi.com/wp-content/uploads/2026/08/abdul-rally-scaled.jpg?fit=1200%2C800&ssl=1";
+
+applyTheme(theme);
+//#endcode
