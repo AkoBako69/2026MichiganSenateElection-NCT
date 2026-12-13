@@ -26964,7 +26964,7 @@ $(`<style>
 
 campaignTrail_temp.candidate_last_name = "El-Sayed";
 campaignTrail_temp.running_mate_last_name = "For Senate";
-campaignTrail_temp.candidate_image_url = "https://media.discordapp.net/attachments/1054255630677966889/1581111809757417584/image.png?ex=6b1e955f&is=6b1d43df&hm=3e50615a4aeeaf104a330d5d68b33bc39041d22956036aad6a78a5263abb4043&format=webp&quality=lossless&width=640&height=640";
+campaignTrail_temp.candidate_image_url = "https://file.garden/aNtjn2887DiA_8HP/abdul.jpg";
 campaignTrail_temp.running_mate_image_url = "https://media.discordapp.net/attachments/1054255630677966889/1581109069270483017/7570b91b-d8a5-47ce-8e6d-1c0ed3792005.png?ex=6b1e92d1&is=6b1d4151&hm=3b28204e28655e164854aa9168d9eca5e91bfb30ea4bee4eb7600b703b8b1fb9&format=webp&quality=lossless&width=640&height=640"
 
 class Song {
