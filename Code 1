@@ -5,12 +5,12 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 2026,
             "display_year": "2026MISenateElection",
-            "summary": "It's time for the 2026 Midterm Elections! Republicans have 53-43 majority in the Senate, but it could all fall down with this predicted 'blue wave.' Where better to begin than Michigan? We fly to Detriot, where we have the former Health Director of Detroit, Abdul El-Sayed for the Democrats running to catch a dream of Medicare-For-All. For the Republicans, we have former congressman Mike Rogers. He has a lot to do, trying to become a Republican senator in Michigan since Spencer Abraham in 1994. LThe polls are open, votes coming in, let's head in..",
-            "image_url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ71QKY40hYayNVp1ByzIKsPc444TsII4ArZMRbcsywiw&s=10",
-            "winning_electoral_vote_number": 46,
+            "summary": "<p>It's time for the 2026 Midterm Elections! Republicans have 53-43 majority in the Senate, but it could all fall down with this predicted 'blue wave.' Where better to begin than Michigan?</p><ul><li>We fly to Detriot, where we have the former Health Director of Detroit, Abdul El-Sayed for the Democrats running to catch a dream of Medicare-For-All.</li><li>For the Republicans, we have former congressman Mike Rogers. He has a lot to do, trying to become a Republican senator in Michigan since Spencer Abraham in 1994.</li></ul><p>LThe polls are open, votes coming in, let's head in..</p>",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/rhehehh2a.jpg",
+            "winning_electoral_vote_number": 42,
             "advisor_url": "https://wdet.org/wp-content/uploads/2026/04/AP26098040025936-1024x683.jpg",
             "recommended_reading": "",
-            "has_visits": 1,
+            "has_visits": 0,
             "no_electoral_majority_image": "../static/images/2012-no-majority.jpg",
             "recommended_reading_enabled": true
         }
@@ -38,15 +38,15 @@ campaignTrail_temp.global_parameter_json = [
             "vote_variable": 1.125,
             "max_swing": 0.12,
             "start_point": 0.94,
-            "candidate_issue_weight": 10,
-            "running_mate_issue_weight": 3,
+            "candidate_issue_weight": 14,
+            "running_mate_issue_weight": 0,
             "issue_stance_1_max": -0.71,
             "issue_stance_2_max": -0.3,
             "issue_stance_3_max": -0.125,
             "issue_stance_4_max": 0.125,
             "issue_stance_5_max": 0.3,
             "issue_stance_6_max": 0.71,
-            "global_variance": 0.01,
+            "global_variance": 0.0075,
             "state_variance": 0.005,
             "question_count": 27,
             "default_map_color_hex": "#C9C9C9",
@@ -66,14 +66,14 @@ campaignTrail_temp.candidate_json = [
             "party": "Democratic Party",
             "state": "Oakland County",
             "priority": 1,
-            "description": "Dr. Abdul El-Sayed is an physician, epidemiologist, and public health official, so you know he's passionate about his healthcare! Graduating with a bachelors from the University of Michigan and a masters & doctorate from Oxford, he's like the cousin your parents compare you too. He was the health director of Detroit, working in public health and then resigned to run for Governor of Michigan. Though, he fell short in the primaries..but he wasn't done! Now, 2026, he runs for U.S. Senate, to achieve the goal of first Muslim U.S. Senator, to bring Medicare for All!",
+            "description": "<p>Dr. Abdul El-Sayed is an physician, epidemiologist, and public health official, so you know he's passionate about his healthcare! Graduating with a bachelors from the University of Michigan and a masters &amp; doctorate from Oxford, he's like the cousin your parents compare you too. He was the health director of Detroit, working in public health and then resigned to run for Governor of Michigan. Though, he fell short in the primaries..but he wasn't done!</p><p>A Democrat from the progressive wing of the party, he's found quite a following amongst younger voters. Though, some within his own party aren't so convinced that his politics will sell in a state like Michigan.</p><p>Now, 2026, he runs for U.S. Senate, to achieve the goal of first Muslim U.S. Senator, to bring Medicare for All!</p>",
             "color_hex": "#6d6ddf",
             "secondary_color_hex": null,
             "is_active": 1,
-            "image_url": "https://fox17.com/resources/media2/1x1/4215/1440/1052x0/90/76ad7325-3b5b-41c5-85a7-2a8b8e29af5d-GettyImages2289211665.jpg",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/abdul.jpg",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
-            "no_electoral_majority_message": "WTF?? YOU MANAGED TO DRAW THE POPULAR VOTE??",
+            "no_electoral_majority_message": "WTF?? You managed to draw the popular vote??",
             "description_as_running_mate": null,
             "candidate_score": 1,
             "running_mate": false
@@ -89,11 +89,11 @@ campaignTrail_temp.candidate_json = [
             "party": "Republican Party",
             "state": "Livingston County",
             "priority": 1,
-            "description": "Former army officer, former FBI agent, he's a military man! After he was done with his service, his attention went to politics. He went into the Michigan State Senate and even then became U.S representative for Michigan. During his time in Congress, Rogers was chair of the House Intelligence Committee, which fits his former FBI resume. He needed to reach the very top though! In 2024, he ran for Senate just like now but lost to Democratic nominee Elissa Slotkin..but he wasn't done!!! Now, he runs again and seems to stand unopposed in the primaries, ready to finish what he started two years ago. Let's go Rogers..(WILLBEPLAYABLE)",
+            "description": "<p>Former army officer, former FBI agent, he's a military man! After he was done with his service, his attention went to politics. He went into the Michigan State Senate and even then became U.S representative for Michigan. During his time in Congress, Rogers was chair of the House Intelligence Committee, which fits his former FBI resume. He needed to reach the very top though!</p><p>In 2024, he ran for Senate just like now but lost to Democratic nominee Elissa Slotkin..but he wasn't done!!! Now, he runs again and seems to stand unopposed in the primaries, ready to finish what he started two years ago. Let's go Rogers..(WILLBEPLAYABLE)</p>",
             "color_hex": "#cc6161",
             "secondary_color_hex": null,
             "is_active": 1,
-            "image_url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Mike-Rogers-Head-Shot-2_%283x4_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+            "image_url": "https://file.garden/aNtjn2887DiA_8HP/mike2.jpg",
             "electoral_victory_message": "This guy wins!",
             "electoral_loss_message": "This guy loses!",
             "no_electoral_majority_message": "We all win?",
@@ -147,6 +147,98 @@ campaignTrail_temp.candidate_json = [
             "candidate_score": 1,
             "running_mate": true
         }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 8002,
+        "fields": {
+            "first_name": "Lydia",
+            "last_name": "Christensen",
+            "election": 47,
+            "party": "Libertarian Party",
+            "state": "Michigan",
+            "priority": 3,
+            "description": "",
+            "color_hex": "#D4B749",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 27284,
+        "fields": {
+            "first_name": "Libertarian Party",
+            "last_name": "",
+            "election": 47,
+            "party": "Libertarian Party",
+            "state": "Michigan",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#D4B749",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": true
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 8003,
+        "fields": {
+            "first_name": "Tim",
+            "last_name": "Long/Others",
+            "election": 47,
+            "party": "U.S. Taxpayers Party / Others",
+            "state": "Michigan",
+            "priority": 4,
+            "description": "",
+            "color_hex": "#9966B5",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": null,
+            "candidate_score": 1,
+            "running_mate": false
+        }
+    },
+    {
+        "model": "campaign_trail.candidate",
+        "pk": 27285,
+        "fields": {
+            "first_name": "U.S. Taxpayers Party / Others",
+            "last_name": "",
+            "election": 47,
+            "party": "U.S. Taxpayers Party / Others",
+            "state": "Michigan",
+            "priority": 1,
+            "description": "",
+            "color_hex": "#9966B5",
+            "secondary_color_hex": null,
+            "is_active": 0,
+            "image_url": "",
+            "electoral_victory_message": "",
+            "electoral_loss_message": "",
+            "no_electoral_majority_message": "",
+            "description_as_running_mate": "",
+            "candidate_score": 1,
+            "running_mate": true
+        }
     }
 ];
  
@@ -166,6 +258,22 @@ campaignTrail_temp.running_mate_json = [
             "candidate": 8000,
             "running_mate": 27283
         }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 134664,
+        "fields": {
+            "candidate": 8002,
+            "running_mate": 27284
+        }
+    },
+    {
+        "model": "campaign_trail.running_mate",
+        "pk": 134665,
+        "fields": {
+            "candidate": 8003,
+            "running_mate": 27285
+        }
     }
 ];
  
@@ -174,7 +282,9 @@ campaignTrail_temp.opponents_default_json = [
         "election": 47,
         "candidates": [
             8000,
-            8001
+            8001,
+            8002,
+            8003
         ]
     }
 ];
@@ -184,18 +294,26 @@ campaignTrail_temp.opponents_weighted_json = [
         "election": 47,
         "candidates": [
             8000,
-            8001
+            8001,
+            8002,
+            8003
         ]
     }
 ];
  
+HistHexcolour = ["#6d6ddf", "#cc6161", "#D4B749", "#9966B5"];
+HistName = ["Abdul El-Sayed", "Mike Rogers", "Lydia Christensen", "Tim Long/Others"];
+HistEV = [14, 69, 0, 0];
+HistPV = ["2,521,908", "2,180,444", "49,699", "46,352"];
+HistPVP = ["52.56%", "45.44%", "1.04%", "0.97%"];
+
 campaignTrail_temp.modBoxTheme = {
-    "header_color": "#0f172a",
+    "header_color": "#00287E",
     "header_text_color": "#ffffff",
     "description_background_color": "#ffffff",
     "description_text_color": "#111827",
-    "main_color": "#bfe6ff",
-    "secondary_color": "#2563eb",
+    "main_color": "#123b83",
+    "secondary_color": "#86473F",
     "ui_text_color": "#ffffff"
 };
  
@@ -209,14 +327,14 @@ jet_data = {
     "descriptionWindowColor": "#86473F",
     "descriptionWindowTextColor": "#ffffff",
     "startButtonColor": "#86473F",
-    "bannerImageUrl": "https://www.image2url.com/r2/default/images/1796254582164-d1d0f6d4-bf7d-4438-bd1c-d0b2b0dcfdf9.webp",
+    "bannerImageUrl": "https://file.garden/aNtjn2887DiA_8HP/ihdwHVpa.jpg",
     "backgroundImageUrl": "https://www.hudsons-detroit.com/wp-content/uploads/2025/10/DetroitSkyline-Aerial-20250623-011-1920x1080.jpg",
     "gameTitle": "THE GRAND TRAIL!",
     "customQuote": "",
     "quoteTextColor": "#ffffff",
     "endingTextColor": "#ffffff",
     "modBoxTheme": {
-        "header_color": "#0f172a",
+        "header_color": "#00287E",
         "header_text_color": "#ffffff",
         "header_image_url": "",
         "header_text_shadow": "",
@@ -224,8 +342,8 @@ jet_data = {
         "header_margin": "",
         "description_background_color": "#ffffff",
         "description_text_color": "#111827",
-        "main_color": "#bfe6ff",
-        "secondary_color": "#2563eb",
+        "main_color": "#123b83",
+        "secondary_color": "#86473F",
         "secondary_hover_color": "",
         "scrollbar_color": "",
         "scrollbar_width": "",
@@ -265,12 +383,162 @@ function applyTheme(theme) {
  
     const style = document.createElement("style");
     style.textContent = `
+      #game_window {
+        background-color: #00205b;
+        background-image: linear-gradient(to bottom, #052560, #00205b);
+      }
+      .game_header {
+        background-color: #00287E;
+        background-image: linear-gradient(to bottom, #052d83, #00287E);
+        border-width: 3px;
+      }
+      .game_header h2 { color: #ffffff; font-style: normal; }
+      .container {
+        background-color: #ffffff;
+        background-image: linear-gradient(to bottom, #ffffff, #fafbfd);
+      }
+      .game_header, .container, #game_window, .content_single, .footer, .footer hr {
+        border-color: #e5ebf4;
+      }
+      .inner_window_w_desc {
+        background-color: #00287E !important;
+        background-image: linear-gradient(to bottom, #052d83, #00287E);
+        color: #ffffff;
+      }
+      .inner_window_front, .person_description_window, .election_description_window, .description_window_small {
+        background-color: #86473F !important;
+        background-image: linear-gradient(to bottom, #894a42, #83443c);
+        color: #ffffff;
+      }
+      .campaign_trail_start_emphasis {
+        background-color: #86473F !important;
+        background-image: linear-gradient(to bottom, #894a42, #83443c);
+      }
+      #menu_container, #overall_result_container, #state_result_container {
+        background-color: #123b83 !important;
+        background-image: linear-gradient(to bottom, #153e86, #103980) !important;
+      }
+      #state_info, #overall_result, #state_result {
+        background-color: #f7f9fc;
+        color: #17253c;
+        border-color: #d0dbea;
+      }
+      #state_info h3, #overall_result h3, #state_result h3,
+      .overlay_window h3, .inner_window_question h3 {
+        background-color: #86473F;
+        background-image: linear-gradient(to bottom, #894a42, #83443c) !important;
+        color: #ffffff;
+        border-color: #e5ebf4;
+      }
+      .inner_window_question h3 { margin-top: .1em; }
+      #game_window:has(.inner_window_question) {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        min-height: 595px;
+        height: auto !important;
+        overflow: visible !important;
+      }
+      .inner_window_question {
+        accent-color: #00287E;
+        box-sizing: border-box;
+        min-height: 348px;
+        height: auto !important;
+        max-height: none;
+        display: flex;
+        flex-direction: column;
+        flex-shrink: 0;
+      }
+      .inner_window_question > .inner_inner_window {
+        height: auto !important;
+        max-height: none !important;
+        flex-shrink: 0;
+        overflow: visible;
+      }
+      .inner_window_question > p:last-of-type {
+        position: static;
+        margin: auto auto .5em auto;
+        padding-top: .4em;
+        flex-shrink: 0;
+      }
+      #game_window:has(.inner_window_question) g:has(> #candidate_pic):has(> .inner_window_sign_display) {
+        display: flex !important;
+        flex-flow: row wrap;
+        justify-content: center;
+        align-items: center;
+        flex: 0 0 auto;
+        width: 100%;
+        height: auto !important;
+        min-height: 0;
+        margin: 0;
+        padding: 0;
+        gap: 0;
+      }
+      #game_window:has(.inner_window_question) #candidate_pic,
+      #game_window:has(.inner_window_question) #running_mate_pic {
+        position: relative !important;
+        inset: auto !important;
+        float: none !important;
+        box-sizing: border-box;
+        flex: 0 0 12em;
+        width: 12em !important;
+        height: 12em !important;
+        max-width: 100%;
+        max-height: none !important;
+        margin: 0 !important;
+        object-fit: contain;
+      }
+      #game_window:has(.inner_window_question) #candidate_pic { order: 1; }
+      #game_window:has(.inner_window_question) #running_mate_pic { order: 3; }
+      #game_window:has(.inner_window_question) .inner_window_sign_display {
+        position: relative !important;
+        inset: auto !important;
+        float: none !important;
+        box-sizing: border-box;
+        order: 2;
+        flex: 0 1 20.5em;
+        width: 20.5em !important;
+        height: 12em !important;
+        min-height: 0 !important;
+        max-height: none !important;
+        max-width: 100%;
+        margin: 0 !important;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .inner_window_sign_display {
+        background-color: #f7f9fc;
+        background-image: linear-gradient(to bottom, #ffffff, #f9fafc);
+        border-style: double;
+        border-color: #b9c8de;
+      }
+      #map_container {
+        background-color: #f7f9fc;
+        border-radius: 1px;
+        box-shadow: inset 0 0 4px rgba(0, 32, 91, .12), 0 0 0 2px rgba(213, 224, 241, .8);
+      }
+      #map_footer { color: #ffffff; }
+      #visit_window button, #election_night_window button, #new_game_window button, #feedback_window button {
+        margin: .5em 0;
+      }
+      .overlay_window { height: auto; }
       #results_container { color: #ffffff; }
+      #final_results_description { scrollbar-color: #aebfda #00205b; }
+      #results_container > .person_image { border-color: #b9c8de; }
       #wittyquote { color: #ffffff; }
-      .game_header h2 { color: #ffffff; }
-      .inner_window_w_desc { background-color: #00287E !important; color: #ffffff; }
-      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #86473F !important; color: #ffffff; }
-      .campaign_trail_start_emphasis { background-color: #86473F !important; }
+      .footer {
+        border-width: .375em 0 .1em;
+        border-style: double none solid;
+        padding: .5em;
+        margin-bottom: 1em;
+      }
+      .footer hr { display: none; }
+      #site_credits p, #site_credits a { color: #ffffff; }
+      .person_description_window a, .election_description_window a,
+      .description_window_small a, #final_results_description a { color: #e1edff; }
+      #state_info a, #overall_result a, #state_result a { color: #00287E; }
     `;
     document.head.appendChild(style);
 }
@@ -283,7 +551,7 @@ const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 theme.coloring_title     = "#00287E";
 theme.coloring_window    = "#00205b";
 theme.coloring_container = "#ffffff";
-theme.header_image = "https://www.image2url.com/r2/default/images/1796254582164-d1d0f6d4-bf7d-4438-bd1c-d0b2b0dcfdf9.webp";
+theme.header_image = "https://file.garden/aNtjn2887DiA_8HP/ihdwHVpa.jpg";
 theme.body_background = "https://www.hudsons-detroit.com/wp-content/uploads/2025/10/DetroitSkyline-Aerial-20250623-011-1920x1080.jpg";
  
 applyTheme(theme);
@@ -314,6 +582,38 @@ applyTheme(theme);
     document.querySelectorAll('input[type=button], input[type=submit], button').forEach(b=>{
       if (b.value === "Click here to begin!") b.value = "Hit the campaign trail!";
     });
+    const labels = {
+      "STATE SUMMARY": "COUNTY SUMMARY", "STATE RESULTS": "COUNTY RESULTS",
+      "State Summary": "County Summary", "State Results": "County Results",
+      "Results by State": "Results by County", "Election Results and Data by State": "Election Results and Data by County",
+      "Closest States": "Closest Counties", "Switch to State Estimate": "Switch to County Estimate",
+      "State Estimate": "County Estimate", "Electoral Vote Estimate": "Counties Won Estimate",
+      "ELECTORAL VOTES": "COUNTIES WON", "Electoral Votes": "Counties Won",
+      "State": "County", "States": "Counties",
+      "Click on a state to view final results.": "Click on a county to view final results.",
+      "Click on a state to view detailed results (once returns for that state arrive).": "Click on a county to view detailed results (once returns for that county arrive).",
+      "Returns for this state are not yet available!": "Returns for this county are not yet available!",
+      "Select a state:": "Select a county:", "View states by:": "View counties by:"
+    };
+    document.querySelectorAll('#state_info, #state_result, #overall_result, #state_results_button, #ev_est, #pvswitcher, #sort_tab_area, #state_tab_area, #overall_election_details, #state_result_data_summary, .final_results_table, .title_h3').forEach(root => {
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+      let node;
+      while ((node = walker.nextNode())) {
+        const value = node.nodeValue.trim();
+        if (Object.prototype.hasOwnProperty.call(labels, value) && labels[value] !== value) node.nodeValue = node.nodeValue.replace(value, labels[value]);
+      }
+    });
+    document.querySelectorAll("#sort_tab_area input, #state_results_button, #pvswitcher input, #state_tab_area input").forEach(b => {
+      if (labels[b.value]) b.value = labels[b.value];
+    });
+    const estimate = document.getElementById('ev_est');
+    if (estimate && estimate.textContent.trim() !== 'Counties Won Estimate') estimate.textContent = 'Counties Won Estimate';
+    for (const id of ['state_info', 'state_result']) {
+      const panel = document.getElementById(id);
+      if (panel) for (const item of panel.children) {
+        if (/^(Electoral Votes|Counties Won)\s*:/i.test(item.textContent.trim())) item.style.display = 'none';
+      }
+    }
   }
   run();
   new MutationObserver(run).observe(document.body,{childList:true,subtree:true});
@@ -376,7 +676,7 @@ e.HomeStateText = "Home County:";
   }
 })();
 (function () {
-  const BAD_CANDIDATE_IDS = new Set(['8001', '18', '19']);
+  const BAD_CANDIDATE_IDS = new Set(['8001', '8002', '8003', '18', '19']);
   const RESET_CANDIDATE_ID = '16';
 
   const IDS = {
@@ -388,7 +688,7 @@ e.HomeStateText = "Home County:";
     finalNext: "opponent_selection_id_button",
     finalBack: "opponent_selection_id_back",
     initialContinue: "election_id_button",
-    gameMapHeader: "inner_window_question"
+    gameMapHeader: ".inner_window_question"
   };
 
   let lastSelectedCandidateId = null;
@@ -402,7 +702,6 @@ e.HomeStateText = "Home County:";
 
     // if the question screen is loaded, we are done with setup
     if (gameMap) {
-      finished = true;
       return;
     }
 
@@ -430,13 +729,12 @@ e.HomeStateText = "Home County:";
       const candidateButton = document.getElementById(IDS.candidateButton);
       const backButton = document.getElementById(IDS.backButton);
 
-      // block 'bad' candidates by removing the Continue button
-      if (BAD_CANDIDATE_IDS.has(currentId) && candidateButton) {
-        candidateButton.remove();
+      if (candidateButton && candidateButton.disabled !== BAD_CANDIDATE_IDS.has(currentId)) {
+        candidateButton.disabled = BAD_CANDIDATE_IDS.has(currentId);
       }
 
       // if a specific candidate should force a Back click
-      else if (currentId === RESET_CANDIDATE_ID && backButton && !candidateButton) {
+      if (currentId === RESET_CANDIDATE_ID && backButton && !candidateButton) {
         backButton.click();
 
         // try to click the initial continue button if we got sent back to start
@@ -448,6 +746,9 @@ e.HomeStateText = "Home County:";
     }
   }
 
+  document.addEventListener("change", event => {
+    if (event.target.id === IDS.candidateInput) automateStartSequence();
+  });
   window.tctAutoStart = { tick: automateStartSequence };
 
 })();
