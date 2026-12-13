@@ -27289,9 +27289,13 @@ window.updateUI = updateUI;
 
 function getAudioElement() {
   if (!audioInstance) {
-    audioInstance = document.createElement("audio");
-    audioInstance.id = "audio";
-    document.body.appendChild(audioInstance);
+    // reuse the player's existing audio element so the on-screen controls work for ending songs too
+    audioInstance = document.getElementById("audio");
+    if (!audioInstance) {
+      audioInstance = document.createElement("audio");
+      audioInstance.id = "audio";
+      document.body.appendChild(audioInstance);
+    }
   }
   return audioInstance;
 }
@@ -27493,6 +27497,19 @@ function setupMusicPlayer() {
     .catch(() => updatePlayPauseIcon(false));
 }
 setupMusicPlayer();
+// ===== STOP CAMPAIGN MUSIC WHEN AN ENDING BEGINS =====
+// (ending songs start after this, so only the campaign music is stopped)
+(function () {
+    const baseEndingPicker = endingPicker;
+    endingPicker = (out, totv, aa, quickstats) => {
+        try {
+            if (typeof window.stopCampaignMusic === "function") window.stopCampaignMusic();
+            else document.querySelectorAll("audio").forEach((a) => a.pause());
+        } catch (err) {}
+        return baseEndingPicker(out, totv, aa, quickstats);
+    };
+})();
+
 //#endcode
 
 campaignTrail_temp.jet_data = [{
