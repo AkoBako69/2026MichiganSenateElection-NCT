@@ -27669,3 +27669,20 @@ campaignTrail_temp.jet_data = [{
     }
 }
 ]
+// This will change the election night song
+const originalElectionNight = electionNight;
+
+electionNight = function (...args) {
+  const electionPlaylist = new Playlist();
+  const electionSong = new Song(
+    "The Man",
+    "The Killers",
+    "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBY0XqxGUp8nI6c5LgtHJS6wfWIg8wL1hl8SpHJHyp6g&s=10",
+    "https://www.image2url.com/r2/default/audio/1797206437676-e97ae10d-4b9e-4c3e-9918-1d0a4d9f537b.mp3"
+  );
+  electionPlaylist.addSong(electionSong);
+  changePlaylist(electionPlaylist);
+
+  return originalElectionNight.apply(this, args);
+};
+
