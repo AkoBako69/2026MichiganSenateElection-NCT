@@ -820,6 +820,541 @@ e.HomeStateText = "Home County:";
     console.warn("Zoinks! Glorble could not find game_window.");
   }
 })();
+class Song {
+  constructor(title, artist, coverLink, audioOrYouTube) {
+    this.title = title;
+    this.artist = artist;
+    this.coverLink = coverLink;
+
+    this.youtubeId = extractYouTubeId(audioOrYouTube);
+    this.audioLink = this.youtubeId ? null : (audioOrYouTube || null);
+  }
+  getTitle() { return this.title; }
+  getArtist() { return this.artist; }
+  getCoverLink() { return this.coverLink; }
+  getAudioLink() { return this.audioLink; }
+  getYouTubeId() { return this.youtubeId; }
+}
+
+class Playlist {
+  constructor() {
+    this.songs = [];
+    this.currentSongIndex = 0;
+  }
+  addSong(song) { this.songs.push(song); }
+  getCurrentSong() { return this.songs[this.currentSongIndex]; }
+
+  playNext() {
+    if (this.songs.length === 0) return;
+    this.currentSongIndex = (this.currentSongIndex + 1) % this.songs.length;
+  }
+
+  playPrevious() {
+    if (this.songs.length === 0) return;
+    this.currentSongIndex = (this.currentSongIndex - 1 + this.songs.length) % this.songs.length;
+  }
+}
+
+window.Playlist = Playlist;
+window.Song = Song;
+
+let activePlaylist = new Playlist();
+let audioInstance = null;
+let currentVolume = 1;
+
+const ASSETS = {
+  bg: "https://i.imgur.com/Ok791w6.png",
+  infoBg: "https://i.imgur.com/BB1ejv6.png",
+  btnPrev: "https://i.imgur.com/imIqTEA.png",
+  btnPlay: "https://i.imgur.com/ttdoyfG.png",
+  btnPause: "https://i.imgur.com/oQbfTxw.png",
+  btnNext: "https://i.imgur.com/7TtaN04.png",
+  volIcon: "https://i.imgur.com/0BJYsXt.png"
+};
+
+let ytApiReady = false;
+let ytPlayer = null;
+let ytPlayerReady = false;
+let ytConstructing = false;
+let ytProgressTimer = null;
+let backendVolume = 1;
+
+const ytHooks = {
+  onEnded: null,
+  onProgress: null
+};
+
+const ytCallbacks = [];
+
+function flushYTCallbacks() {
+  if (!ytPlayer || typeof ytPlayer.loadVideoById !== "function") return;
+  while (ytCallbacks.length) {
+    const cb = ytCallbacks.shift();
+    try {
+      cb?.();
+    } catch (e) {
+      console.log("YouTube player callback failed.", e);
+    }
+  }
+}
+
+function extractYouTubeId(url) {
+  if (typeof url !== "string") return null;
+  const match = url.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|v\/|shorts\/))([\w-]{11})/);
+  return match ? match[1] : null;
+}
+
+function isYouTubeSong(song) {
+  return !!song?.getYouTubeId?.();
+}
+
+(function injectYouTubeAPI() {
+  if (document.getElementById("yt-iframe-api")) return;
+  const tag = document.createElement("script");
+  tag.id = "yt-iframe-api";
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+})();
+
+window.onYouTubeIframeAPIReady = function () {
+  ytApiReady = true;
+};
+
+function applyVolumeToYT() {
+  if (!ytPlayer || typeof ytPlayer.setVolume !== "function") return;
+  try {
+    ytPlayer.setVolume(Math.round(backendVolume * 100));
+    if (backendVolume === 0) ytPlayer.mute();
+    else ytPlayer.unMute();
+  } catch (e) {}
+}
+
+function ensureYTPlayer(onReady) {
+  if (onReady) ytCallbacks.push(onReady);
+  if (ytPlayer && ytPlayerReady && typeof ytPlayer.loadVideoById === "function") {
+    flushYTCallbacks();
+    return;
+  }
+  if (ytConstructing) return;
+
+  const createPlayer = () => {
+    let holder = document.getElementById("ytplayer");
+    if (!holder) {
+      const el = document.createElement("div");
+      el.id = "ytplayer";
+      el.style.width = "0px";
+      el.style.height = "0px";
+      el.style.position = "absolute";
+      el.style.overflow = "hidden";
+      el.style.pointerEvents = "none";
+      document.body.appendChild(el);
+      return el;
+    }
+
+    ytConstructing = true;
+    try {
+      ytPlayer = new YT.Player("ytplayer", {
+        height: "0",
+        width: "0",
+        videoId: "",
+        playerVars: {
+          autoplay: 0,
+          controls: 0,
+          disablekb: 1,
+          fs: 0,
+          rel: 0,
+          playsinline: 1
+        },
+        events: {
+          onReady: (event) => {
+            ytConstructing = false;
+            ytPlayer = event.target;
+            ytPlayerReady = true;
+            applyVolumeToYT();
+            flushYTCallbacks();
+          },
+          onStateChange: (e) => {
+            if (e.data === YT.PlayerState.ENDED) {
+              ytHooks.onEnded?.();
+            }
+            if (e.data === YT.PlayerState.PLAYING) {
+              applyVolumeToYT();
+            }
+          }
+        }
+      });
+    } catch (e) {
+      ytConstructing = false;
+      console.log("Could not create the YouTube player.", e);
+      return;
+    }
+
+  };
+
+  if (ytApiReady && window.YT && window.YT.Player) {
+    createPlayer();
+  } else {
+    const timer = setInterval(() => {
+      if (ytApiReady && window.YT && window.YT.Player) {
+        clearInterval(timer);
+        createPlayer();
+      }
+    }, 50);
+  }
+}
+
+function stopYTProgressPump() {
+  if (ytProgressTimer) {
+    clearInterval(ytProgressTimer);
+    ytProgressTimer = null;
+  }
+}
+
+function startYTProgressPump() {
+  stopYTProgressPump();
+  ytProgressTimer = setInterval(() => {
+    ytHooks.onProgress?.(backendGetCurrentTime(), backendGetDuration());
+  }, 250);
+}
+
+function backendSetSrcAndLoad(song, audio) {
+  if (!song) return;
+
+  if (isYouTubeSong(song)) {
+    stopYTProgressPump();
+    ensureYTPlayer(() => {
+      ytPlayer.loadVideoById(song.getYouTubeId());
+      applyVolumeToYT();
+    });
+    audio.pause();
+    audio.removeAttribute("src");
+    audio.load();
+  } else {
+    stopYTProgressPump();
+    if (ytPlayer) {
+      try { ytPlayer.stopVideo(); } catch (e) {}
+    }
+    audio.src = song.getAudioLink() || "";
+    audio.load();
+  }
+}
+
+function ytCurrentSong() { return activePlaylist.getCurrentSong(); }
+function ytAudioElement() { return getAudioElement(); }
+
+function backendPlay(audio) {
+  const song = ytCurrentSong();
+  if (!song) return Promise.resolve();
+
+  if (isYouTubeSong(song)) {
+    return new Promise((resolve) => {
+      ensureYTPlayer(() => {
+        ytPlayer.playVideo();
+        resolve();
+      });
+    });
+  }
+
+  return audio.play().catch(e => {
+    console.log("Playback deferred for user interaction.", e);
+  });
+}
+
+function backendPause(audio) {
+  const song = ytCurrentSong();
+  if (!song) return;
+
+  if (isYouTubeSong(song)) {
+    ytPlayer?.pauseVideo?.();
+  } else {
+    audio.pause();
+  }
+}
+
+function backendSetVolume(audio, volume) {
+  backendVolume = volume;
+  audio.volume = volume;
+  if (isYouTubeSong(ytCurrentSong())) applyVolumeToYT();
+}
+
+function backendGetCurrentTime() {
+  const song = ytCurrentSong();
+  if (isYouTubeSong(song) && ytPlayer) return ytPlayer.getCurrentTime?.() || 0;
+  const audio = ytAudioElement();
+  return audio ? audio.currentTime || 0 : 0;
+}
+
+function backendGetDuration() {
+  const song = ytCurrentSong();
+  if (isYouTubeSong(song) && ytPlayer) return ytPlayer.getDuration?.() || 0;
+  const audio = ytAudioElement();
+  return audio ? audio.duration || 0 : 0;
+}
+
+function backendSeekTo(seconds) {
+  const song = ytCurrentSong();
+  if (isYouTubeSong(song) && ytPlayer) {
+    ytPlayer.seekTo(seconds, true);
+  } else {
+    const audio = ytAudioElement();
+    if (audio && Number.isFinite(audio.duration)) audio.currentTime = seconds;
+  }
+}
+
+function changePlaylist(newPlaylist) {
+  activePlaylist = newPlaylist;
+  activePlaylist.currentSongIndex = 0;
+
+  updateUI(activePlaylist);
+
+  const audio = getAudioElement();
+  const song = activePlaylist.getCurrentSong();
+
+  if (song) {
+    backendSetSrcAndLoad(song, audio);
+    startYTProgressPump();
+    backendPlay(audio);
+    updatePlayPauseIcon(true);
+  }
+}
+window.changePlaylist = changePlaylist;
+
+function updateUI(playlist) {
+  const currentSong = playlist.getCurrentSong();
+  const player = document.getElementById("player");
+
+  if (!player || !currentSong) return;
+
+  const cover = player.querySelector("#cover");
+  const title = player.querySelector("#title");
+  const artist = player.querySelector("#artist");
+
+  if (cover) {
+    cover.alt = "Album artwork";
+    const fallback = "data:image/svg+xml," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="176" height="176" viewBox="0 0 176 176"><rect width="176" height="176" fill="#20252b"/><circle cx="88" cy="88" r="53" fill="#111820" stroke="#59616b" stroke-width="2"/><circle cx="88" cy="88" r="17" fill="#8395aa"/><circle cx="88" cy="88" r="4" fill="#20252b"/></svg>');
+    cover.onerror = () => { cover.onerror = null; cover.src = fallback; };
+    cover.src = currentSong.getCoverLink() || fallback;
+  }
+  if (title) title.textContent = currentSong.getTitle();
+  if (artist) artist.textContent = currentSong.getArtist();
+}
+window.updateUI = updateUI;
+
+function getAudioElement() {
+  if (!audioInstance) {
+    audioInstance = document.createElement("audio");
+    audioInstance.id = "audio";
+    document.body.appendChild(audioInstance);
+  }
+  return audioInstance;
+}
+
+function updatePlayPauseIcon(isPlaying) {
+  const btn = document.getElementById("playPauseButton");
+  if (btn) {
+    btn.src = isPlaying ? ASSETS.btnPause : ASSETS.btnPlay;
+  }
+}
+function setupMusicPlayer() {
+  const gameWindow = document.getElementById("game_window");
+  if (!gameWindow) {
+    console.warn("game_window element not found. Player will not be attached.");
+    return;
+  }
+
+  if (document.getElementById("player")) return;
+
+  const defaultSongs = [
+    ["The Promised Land", "Bruce Springsteen ", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRteEnfTlsqCNE5dNYXtxu2j2mVNImnjMAvhryzGbf2ZJEbhqxTU8AcWEj&s=10", "https://www.image2url.com/r2/default/audio/1796518986895-88e92544-73c3-46af-9a29-04b80dafc494.mp3"],
+    ["Lose Yourself", "Eminem", "https://i.scdn.co/image/ab67616d0000b273968da85f248a7e7747767801", "https://www.image2url.com/r2/default/audio/1796518987928-3e2d6229-398f-4ced-8e9e-eed820adbdb6.mp3"],
+    ["Power To The People", "John Lennon", "https://www.johnlennon.com/wp-content/uploads/2018/01/Power-to-The-People-John-Lennon-Plastic-Ono-Band-single-cover-min.jpg", "https://www.image2url.com/r2/default/audio/1796519156769-75f02ce2-3ed8-4cba-971f-7fad25a21752.mp3"],
+    ["The Rising", "Bruce Springsteen", "https://upload.wikimedia.org/wikipedia/en/b/b6/Springsteen_The_Rising.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", "https://www.image2url.com/r2/default/audio/1796518953589-02a2e580-acac-4be0-99a3-f93942145887.mp3"],
+  ];
+
+  if (activePlaylist.songs.length === 0) {
+    defaultSongs.forEach(data => activePlaylist.addSong(new Song(...data)));
+  }
+
+  const style = document.createElement("style");
+  style.textContent = `
+    #player {
+      border: 3px solid #e5ebf4;
+      display: flex;
+      flex-direction: row;
+      height: 191px;
+      background-image: url("${ASSETS.bg}");
+      font-family: sans-serif;
+	  padding: 0 .5em;
+    }
+    #display-box { display: flex; align-items: center; width: 50%; }
+    #cover { width: 176px; height: 176px; object-fit: cover; }
+    #info-container {
+      display: flex;
+      height: 178px; width: 127px; margin-top: 3px;
+      background-image: url("${ASSETS.infoBg}");
+      background-size: cover; color: white;
+    }
+    #song-info { width: 100%; padding: 5px; box-sizing: border-box; }
+    #artist { margin: 0; font-size: 12px; opacity: 0.9; }
+    #controls-container {
+      display: flex; flex-direction: column; align-items: center;
+      margin: 10px; width: 100%; padding-top: 15px;
+    }
+    #controls { display: flex; flex-direction: row; justify-content: center; gap: 10px; cursor: pointer; }
+    #controls img { transition: transform 0.1s; }
+    #controls img:active { transform: scale(0.95); }
+    #progress-bar-container { width: 100%; margin-top: 15px; text-align: center; }
+    #progress-bar { width: 80%; cursor: pointer; }
+    #volume-container { display: flex; flex-direction: column; align-items: center; justify-content: center; margin-top: -1em; }
+    .vol-wrapper { position: relative; height: 126px; margin-top: 5px; }
+    #volumeSlider {
+      width: 8px; height: 100%;
+	  writing-mode: vertical-lr;
+	  direction: rtl;
+    }
+    #volume-display { font-weight: bold; display: none; }
+  `;
+  document.head.appendChild(style);
+
+  const playerContainer = document.createElement("div");
+  playerContainer.id = "player";
+  playerContainer.innerHTML = `
+    <div id="display-box">
+      <img id="cover" src="">
+      <div id="info-container">
+        <div id="song-info">
+          <h3 id="title"></h3>
+          <p id="artist"></p>
+        </div>
+      </div>
+    </div>
+    <div id="controls-container">
+      <div id="controls">
+        <img id="prevButton" src="${ASSETS.btnPrev}" alt="Previous">
+        <img id="playPauseButton" src="${ASSETS.btnPlay}" alt="Play/Pause">
+        <img id="nextButton" src="${ASSETS.btnNext}" alt="Next">
+      </div>
+      <div id="progress-bar-container">
+        <input type="range" id="progress-bar" value="0" max="100" step="0.1">
+      </div>
+    </div>
+    <div id="volume-container">
+      <img src="${ASSETS.volIcon}" alt="Volume">
+      <div class="vol-wrapper">
+        <input type="range" id="volumeSlider" min="0" max="9" step="1" value="1" orient="vertical">
+      </div>
+      <span id="volume-display">1</span>
+    </div>
+  `;
+
+  gameWindow.insertAdjacentElement("afterend", playerContainer);
+
+  const audio = getAudioElement();
+  const startSong = activePlaylist.getCurrentSong();
+  if (startSong) backendSetSrcAndLoad(startSong, audio);
+  backendSetVolume(audio, currentVolume / 9);
+
+  const playPauseBtn = document.getElementById("playPauseButton");
+  const prevBtn = document.getElementById("prevButton");
+  const nextBtn = document.getElementById("nextButton");
+  const progressBar = document.getElementById("progress-bar");
+  const volumeSlider = document.getElementById("volumeSlider");
+  const volDisplay = document.getElementById("volume-display");
+
+  playPauseBtn.addEventListener("click", () => {
+    if (isYouTubeSong(activePlaylist.getCurrentSong())) {
+      const isPlaying = window.YT?.PlayerState
+        ? ytPlayer?.getPlayerState?.() === YT.PlayerState.PLAYING
+        : false;
+      if (isPlaying) {
+        backendPause(audio);
+        updatePlayPauseIcon(false);
+      } else {
+        backendPlay(audio);
+        updatePlayPauseIcon(true);
+      }
+      return;
+    }
+
+    if (audio.paused) {
+      audio.play();
+      updatePlayPauseIcon(true);
+    } else {
+      audio.pause();
+      updatePlayPauseIcon(false);
+    }
+  });
+
+  const playSongAtIndex = () => {
+    const song = activePlaylist.getCurrentSong();
+    if (!song) return;
+
+    updateUI(activePlaylist);
+    backendSetSrcAndLoad(song, audio);
+    startYTProgressPump();
+    backendPlay(audio);
+    updatePlayPauseIcon(true);
+  };
+
+  ytHooks.onEnded = () => {
+    activePlaylist.playNext();
+    playSongAtIndex();
+  };
+
+  ytHooks.onProgress = (current, duration) => {
+    if (duration > 0) progressBar.value = (current / duration) * 100;
+  };
+
+  nextBtn.addEventListener("click", () => {
+    if (window.__endingMode) return; // ending song is playing: ignore
+    activePlaylist.playNext();
+    playSongAtIndex();
+  });
+
+  prevBtn.addEventListener("click", () => {
+    if (window.__endingMode) return; // ending song is playing: ignore
+    activePlaylist.playPrevious();
+    playSongAtIndex();
+  });
+
+  audio.addEventListener("timeupdate", () => {
+    if (Number.isFinite(audio.duration)) {
+      const progress = (audio.currentTime / audio.duration) * 100;
+      progressBar.value = progress;
+    }
+  });
+
+  audio.addEventListener("ended", () => {
+    if (window.__endingMode) return; // ending song is playing: ignore
+    activePlaylist.playNext();
+    playSongAtIndex();
+  });
+
+  progressBar.addEventListener("input", () => {
+    const duration = backendGetDuration();
+    if (duration > 0) backendSeekTo((progressBar.value / 100) * duration);
+  });
+
+  volumeSlider.addEventListener("input", (e) => {
+    currentVolume = parseInt(e.target.value, 10);
+    volDisplay.textContent = currentVolume;
+    backendSetVolume(audio, currentVolume / 9);
+  });
+
+  updateUI(activePlaylist);
+  startYTProgressPump();
+  backendPlay(audio)
+    .then(() => updatePlayPauseIcon(true))
+    .catch(() => updatePlayPauseIcon(false));
+}
+setupMusicPlayer();
+
+// Lets code 2 stop the campaign music when an ending starts
+window.stopCampaignMusic = function () {
+  window.__endingMode = true; // from now on the player controls the ending song
+  try { backendPause(getAudioElement()); } catch (e) {}
+  try { updatePlayPauseIcon(false); } catch (e) {}
+};
 
 
 //#endcode
