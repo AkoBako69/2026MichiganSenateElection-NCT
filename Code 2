@@ -7,14 +7,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 15978,
         "fields": {
-            "description": "We land! It's the last week before the August 4 Democratic primary, and the race against U.S. Rep. Haley Stevens is tight. Polls show you energizing young and progressive voters while Stevens leads with party regulars and suburban moderates. Stevens' allies say you are too far left to win in November, your allies want you to hit back, and your strategists are split on whether to spend the final week on TV, in Detroit, or in the suburbs. How do you play the final week?"
+            "description": "We land! It's the last week before the August 4 Democratic primary. Mallory McMorrow has suspended her campaign, though her name will still be on the ballot, and the race between you and U.S. Rep. Haley Stevens is tight. Stevens has much of the party leadership behind her, while your campaign has drawn some rather impressive crowds of its own. Her allies insist you're too far left to beat Rogers in November, and your strategists are split on how to spend these last few days. How do you play the final week?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 15992,
         "fields": {
-            "description": "The morning after your narrow Democratic primary win over U.S. Rep. Haley Stevens, you step out in Detroit to launch the general election against former U.S. Rep. Mike Rogers! National reporters are blunt: you've never actually held elected office, you're a progressive nominee in a toss-up state, and Republicans are already calling you too extreme. Why you, and why now?"
+            "description": "With the Democratic primary behind you, you step out in Detroit to launch the general election against former U.S. Rep. Mike Rogers! National reporters are blunt: you've never actually held elected office, you're a progressive nominee in a toss-up state, and Republicans are already calling you too extreme. Why you, and why now?"
         }
     },
     {
@@ -28,7 +28,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 16015,
         "fields": {
-            "description": "Former President Barack Obama and former Vice President Kamala Harris have offered to campaign for you in Detroit! Surrogates like these can turn out the base, but some advisors say they will feed the argument that you are a creature of the national party..."
+            "description": "Former President Barack Obama and former Vice President Kamala Harris have offered to campaign for you in Detroit! Some of your old criticisms of Obama have found their way into Republican ads, and there are people in your own campaign who'd rather you kept your distance from the national party. Then again, it's Obama and Kamala in Detroit... what do you wanna do?"
         }
     },
     {
@@ -91,7 +91,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 16085,
         "fields": {
-            "description": "Outside groups are outspending your campaign on TV across Michigan, and polling shows it is starting to move numbers. Your \"money out of politics\" pitch is your signature, but consultants say you will lose your boosts without more cash. You're starting to hear the juicy wealthy donors whispering in your ear..."
+            "description": "Outside groups are outspending your campaign on TV across Michigan, and the ads are beginning to take their toll. Your "money out of politics" pitch is your signature, but your consultants are wondering how much longer you can afford to let Rogers have the airwaves to himself. You're starting to hear the juicy wealthy donors whispering in your ear..."
         }
     },
     {
@@ -119,7 +119,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 16121,
         "fields": {
-            "description": "The same moderator asks whether you would pause the state gas tax, an idea Rogers has also floated. Consumer groups say a pause could help drivers right away... but critics warn it would drain money from road repair."
+            "description": "The same moderator asks whether you'd support a temporary suspension of Michigan's gas tax, an idea Rogers has also floated. With prices where they are, there's considerable appetite for the idea, though critics warn it would drain money from road repair. Where do you stand?"
         }
     },
     {
@@ -175,14 +175,14 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 16198,
         "fields": {
-            "description": "Two days before Election Day, Haley Stevens announces that she is endorsing Mike Rogers! What the?! Cable news treats it as a major blow, while Democrats wonder how to respond. How do you even approach this?"
+            "description": "Two days before Election Day, Haley Stevens turns up at a church in Detroit alongside Mike Rogers and announces that she's endorsing him! What the?! The two of you were supposed to appear together this Sunday, and now she's on television explaining why she's voting Republican. Democrats are scrambling to respond, and you've barely got 48 hours until the election. How do you even approach this?"
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 16205,
         "fields": {
-            "description": "It is the final week of the campaign and the polls show a toss-up. Your finance team has several million dollars committed by Monday, and every dollar spent in one region cannot be spent in another. Strategists are split... Detroit turnout, the Macomb and Oakland suburbs, West Michigan, or rural and northern Michigan. It's your choice, man."
+            "description": "Election Day is almost here, and the polls show a toss-up. Your finance team still has several million dollars to work with, and you've got time for one last swing through Michigan. Strategists are split... Detroit turnout, the Macomb and Oakland suburbs, West Michigan, or rural and northern Michigan. It's your choice, man."
         }
     },
     {
@@ -240,7 +240,7 @@ campaignTrail_temp.answers_json = [
         "pk": 15996,
         "fields": {
             "question": 15992,
-            "description": "Let me be honest with you. Groceries, gas, insurance and rent all cost more, and Washington is not listening. I'm running on one promise: to fight for affordability for every Michigander who feels squeezed, no matter who they voted for last time."
+            "description": "Let me be honest with you. Groceries, gas, insurance, and rent all cost more, and Washington is not listening. I'm running on one promise: to fight for affordability for every Michigander who feels squeezed, no matter who they voted for last time."
         }
     },
     {
@@ -264,7 +264,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16006,
         "fields": {
             "question": 16005,
-            "description": "This week, I'll sit down with Black pastors and neighborhood leaders in Detroit, and with Jewish neighbors in Oakland County. I won't ask for your vote before I've listened to what you need. If I earn your trust, I'll ask you to help lead this campaign."
+            "description": "This week, I'll sit down with Black pastors and neighborhood leaders in Detroit and with Jewish neighbors in Oakland County. I won't ask for your vote before I've listened to what you need. If I earn your trust, I'll ask you to help lead this campaign."
         }
     },
     {
@@ -272,7 +272,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16008,
         "fields": {
             "question": 16005,
-            "description": "Detroit is the heart of this party, so I'm spending my first weeks there. I'll be in parks, barbershops and union halls, everywhere! We win this by turning out the people who are already with us."
+            "description": "Detroit is the heart of this party, so I'm spending my first weeks there. I'll be in parks, barbershops, and union halls, everywhere! We win this by turning out the people who are already with us."
         }
     },
     {
@@ -296,7 +296,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16016,
         "fields": {
             "question": 16015,
-            "description": "I'm honored they want to help, and I'll definitely welcome them to Detroit. We're going to pack a hall, register voters and make sure everyone knows their early-voting opportunities. Every vote in this city counts."
+            "description": "I'm honored they want to help, and I'll definitely welcome them to Detroit. We're going to pack a hall, register voters, and make sure everyone knows their early-voting opportunities. Every vote in this city counts."
         }
     },
     {
@@ -312,7 +312,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16020,
         "fields": {
             "question": 16015,
-            "description": "I'd be grateful to have them, and I'd ask them to visit Grand Rapids and Lansing as well as Detroit. Every part of Michigan deserves to hear from leaders who care about working families. Let's use their star power to reach new voters."
+            "description": "I'd be grateful to have them, and I'd ask them to visit Grand Rapids, Lansing, and Detroit. Every part of Michigan deserves to hear from leaders who care about working families. Let's use their star power to reach new voters."
         }
     },
     {
@@ -344,7 +344,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16029,
         "fields": {
             "question": 16022,
-            "description": "I'll have a full plan soon, and I'll work with anyone who wants to lower costs. Right now, I'm listening to families like yours and gathering notes. Give me a little time and you'll see the details, okay?"
+            "description": "I'll have a full plan soon, and I'll work with anyone who wants to lower costs. Right now, I'm listening to families like yours and gathering notes. Give me a little time, and you'll see the details, okay?"
         }
     },
     {
@@ -376,7 +376,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16038,
         "fields": {
             "question": 16031,
-            "description": "I'll bring drivers, insurers and consumer groups to one table and write a bipartisan plan with them. Rates won't fall unless everyone has a seat. I'll push for it in Washington with Republicans and Democrats alike."
+            "description": "I'll bring drivers, insurers, and consumer groups to one table and write a bipartisan plan with them. Rates won't fall unless everyone has a seat. I'll push for it in Washington with Republicans and Democrats alike."
         }
     },
     {
@@ -432,7 +432,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16054,
         "fields": {
             "question": 16049,
-            "description": "Layoffs are heartbreaking, I understand... but we can't hold back change. I'll push for retraining and clean-energy jobs so workers have a path to something better. We have to look at the long term..."
+            "description": "Layoffs are heartbreaking, I understand... but we can't hold back change. I'll push for retraining and clean-energy jobs, so workers have a path to something better. We have to look at the long term..."
         }
     },
     {
@@ -440,7 +440,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16055,
         "fields": {
             "question": 16049,
-            "description": "I want to see the facts before I say anything. I'll meet with the union and the company and decide next steps. I don't want to make promises I can't keep."
+            "description": "I want to see the facts before I say anything. I'll meet with the union and the company and decide on next steps. I don't want to make promises I can't keep."
         }
     },
     {
@@ -472,7 +472,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16065,
         "fields": {
             "question": 16058,
-            "description": "I'd put tariffs on Chinese EVs and invest heavily in battery plants here at home. That protects jobs, keeps the supply chain in Michigan and shows we won't cave to unfair competition. This is how we win."
+            "description": "I'd put tariffs on Chinese EVs and invest heavily in battery plants here at home. That protects jobs, keeps the supply chain in Michigan, and shows we won't cave to unfair competition. This is how we win."
         }
     },
     {
@@ -480,7 +480,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16068,
         "fields": {
             "question": 16067,
-            "description": "I want to lower what people pay right now, erase medical debt and make sure no one goes bankrupt because they got sick. Medicare for All is where I want us to end up, and I'll show every family what they would save. We can meet people where they are and still fight for the big idea."
+            "description": "I want to lower what people pay right now, erase medical debt, and make sure no one goes bankrupt because they got sick. Medicare for All is where I want us to end up, and I'll show every family what they would save. We can meet people where they are and still fight for the big idea."
         }
     },
     {
@@ -648,7 +648,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16114,
         "fields": {
             "question": 16112,
-            "description": "While families are struggling to afford a tank of gas, oil companies are making enormous profits. And now working people are being asked to bear the costs of another international conflict. That's unacceptable. I'll push for investigations into potential price-gouging, demand accountability from energy corporations, and make sure Washington understands that ordinary Americans shouldn't be paying the price for decisions they had no part in making."
+            "description": "While families are struggling to afford a tank of gas, oil companies are making enormous profits. And now, working people are being asked to bear the costs of another international conflict. That's unacceptable. I'll push for investigations into potential price-gouging, demand accountability from energy corporations, and make sure Washington understands that ordinary Americans shouldn't be paying the price for decisions they had no part in making."
         }
     },
     {
@@ -672,7 +672,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16122,
         "fields": {
             "question": 16121,
-            "description": "I'd support a pause, but I'd pay for road repairs by making big corporations pay their fair share. Drivers need relief now, and potholes shouldn't be the price of it. To be honest, I'll work with anyone who wants to lower what people pay."
+            "description": "I'd support a pause, and I'd work to get Michigan the money it needs for road repairs by making big corporations pay their fair share. Drivers need relief now, and potholes shouldn't be the price of it. To be honest, I'll work with anyone who wants to lower what people pay."
         }
     },
     {
@@ -696,7 +696,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16128,
         "fields": {
             "question": 16121,
-            "description": "Erm... I'm looking at all the options and listening to experts. I'll stand with whatever lowers prices most. I don't want to promise something without knowing the details now."
+            "description": "Erm... I'm looking at all the options and listening to experts. I'll stand with whatever lowers prices the most. I don't want to promise something without knowing the details now."
         }
     },
     {
@@ -712,7 +712,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16133,
         "fields": {
             "question": 16130,
-            "description": "I support Michigan's constitutional amendment, and I'll vote to protect it. Though, I do respect that people see this differently, and I want to bring everyone into the conversation. This is deeply personal for many families..."
+            "description": "I support Michigan's constitutional amendment, and I'll vote to protect it. Though I do respect that people see this differently, and I want to bring everyone into the conversation. This is deeply personal for many families..."
         }
     },
     {
@@ -720,7 +720,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16135,
         "fields": {
             "question": 16130,
-            "description": "My focus is on the cost of living right now. People tell me they're worried about prices and jobs, and I'll talk about what I can do for them. We've already slammed abortion where it should be. Other issues will have their time, I promise..."
+            "description": "My focus is on the cost of living right now. People tell me they're worried about prices and jobs, and I'll talk about what I can do for them. Michigan voters already settled the question of abortion back in 2022. Other issues will have their time, I promise..."
         }
     },
     {
@@ -880,7 +880,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16181,
         "fields": {
             "question": 16180,
-            "description": "Money out of politics, money in your pocket. I'll take on corporations, end the war that's raising your prices and make sure health care is a right. I'm asking for your help. Let's make a change."
+            "description": "Money out of politics, money in your pocket. I'll take on corporations, end the war that's raising your prices, and make sure health care is a right. I'm asking for your help. Let's make a change."
         }
     },
     {
@@ -912,7 +912,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16190,
         "fields": {
             "question": 16189,
-            "description": "I'll head north to listen about prices, clinics and doctors. I'll sit in diners, visit small businesses and ask what we can do to help. You deserve to be heard, mah country brothers."
+            "description": "I'll head north to listen about prices, clinics, and doctors. I'll sit in diners, visit small businesses, and ask what we can do to help. You deserve to be heard, mah country brothers."
         }
     },
     {
@@ -936,7 +936,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16196,
         "fields": {
             "question": 16189,
-            "description": "I'm meeting small-business owners, hunters and anglers in small towns. No cameras, no script, just conversation. I want people to see that I'm one of them."
+            "description": "I'm meeting small-business owners, hunters, and anglers in small towns. No cameras, no script, just conversation. I want people to see that I'm one of them."
         }
     },
     {
@@ -984,7 +984,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16208,
         "fields": {
             "question": 16205,
-            "description": "Let's go to Grand Rapids and West Michigan, where Democrats haven't spent in years. If we can lose by less there, it changes the whole map. Show people we're listening to them."
+            "description": "Let's go to Grand Rapids and spend some time in the rest of West Michigan. There are plenty of places out there where our party could stand to do a little more campaigning. If we can lose by less there, it changes the whole map. Show people we're listening to them."
         }
     },
     {
@@ -1000,7 +1000,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16211,
         "fields": {
             "question": 16210,
-            "description": "Michigan is a state of mechanics, nurses and builders. Tomorrow, you have the power to decide what kind of future we build: good jobs, affordable care and a politics that works for you. Your vote is your voice. It's your power. Use it today."
+            "description": "Michigan is a state of mechanics, nurses and builders. Tomorrow, you have the power to decide what kind of future we build: good jobs, affordable care and a politics that works for you. Your vote is your voice. It's your power. Use it tomorrow."
         }
     },
     {
@@ -25171,7 +25171,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15980,
             "candidate": 8000,
-            "answer_feedback": "Your respect and presence on the ground consolidate the base, and you win comfortably!"
+            "answer_feedback": "The last few days of campaigning go exceptionally well. Even some of McMorrow's former supporters come out to volunteer for you, and the returns from Grand Rapids and the college towns are looking pretty good! Stevens does well in her home territory, but by the end of the night, it's clear that you've won comfortably. Congratulations, akhi!"
         }
     },
     {
@@ -25180,7 +25180,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15983,
             "candidate": 8000,
-            "answer_feedback": "Yeah, this lands with suburban Democrats, but partisans remain cool. You clinch the nomination narrowly. Will you really beat da Big Rogers in November? We'll see..."
+            "answer_feedback": "Yeah, you manage to win over some of the Democrats who were concerned about your chances in November, though the final week isn't particularly exciting for your more ardent supporters. It's a terribly long night at the Majestic Theatre. Come Wednesday morning, you've clinched the nomination by the slimmest of margins. Will you really beat da Big Rogers in November? We'll see..."
         }
     },
     {
@@ -25189,7 +25189,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15985,
             "candidate": 8000,
-            "answer_feedback": "Unfortunately, man... these attacks backfire with undecideds. Base turnout falls and Stevens narrowly clinches the nomination... Damn!"
+            "answer_feedback": "Unfortunately, man... the last few days of the primary are spent rehashing the fight over Stevens' donors. The ads keep coming, and your attacks do little to bring out anyone who wasn't already with you. Turnout among your supporters falls short, and Stevens narrowly clinches the nomination... Damn!"
         }
     },
     {
@@ -25198,7 +25198,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 15989,
             "candidate": 8000,
-            "answer_feedback": "Why not, bro?? Primary voters feel taken for granted, and you let Stevens take advantage of that and so she clinches the nomination... Lock in."
+            "answer_feedback": "Why not, bro?? Stevens spends the last few days appearing alongside Michigan Democrats while you're already talking about Mike Rogers. Come Tuesday, turnout is disappointing in some of the very places your campaign was counting on. By the time the networks call the race for Stevens, you're having to think about a concession speech rather than a general election campaign... Lock in."
         }
     },
     {
@@ -25279,7 +25279,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16016,
             "candidate": 8000,
-            "answer_feedback": "Release the Obamanation! He and the former VP bring big, juicy crowds and a strong turnout lift in Detroit!"
+            "answer_feedback": "Release the Obamanation! He and Kamala draw a big, juicy crowd in Detroit. Kamala talks up your work in public health, and Obama gets a good laugh out of some of your old remarks about him. The folks at your voter registration tables have their hands full!"
         }
     },
     {
@@ -25288,7 +25288,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16018,
             "candidate": 8000,
-            "answer_feedback": "You protect your mutation brand but you could be leaving out some boosts... why no Obamanation?"
+            "answer_feedback": "You get to keep your mutation brand, I suppose. Your old remarks about Obama are still making the rounds in Republican ads, though, and it would've been nice to have the man himself standing beside you in Detroit... why no Obamanation?"
         }
     },
     {
@@ -25333,7 +25333,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16029,
             "candidate": 8000,
-            "answer_feedback": "I sense a dodge... give them something to note, akhi!"
+            "answer_feedback": "I sense a dodge... the poor woman has brought you her electric bill and you've told her to give you a little more time. Give them something to note, akhi!"
         }
     },
     {
@@ -25414,7 +25414,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16050,
             "candidate": 8000,
-            "answer_feedback": "Unions see a fighter in you! Let's go and unionize! :D"
+            "answer_feedback": "Unions see a fighter in you! The workers at the gate are especially glad to hear you bring up pensions. A fair few of them have put years into that plant and are worried about more than just their next paycheck. Let's go and unionize! :D"
         }
     },
     {
@@ -25423,7 +25423,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16052,
             "candidate": 8000,
-            "answer_feedback": "Yeahh very strong, but weak on specifics."
+            "answer_feedback": "Yeahh, pretty strong words for the company, and the guys at the gate appreciate that. They'd still like to know if there's any hope of getting their jobs back."
         }
     },
     {
@@ -25504,7 +25504,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16072,
             "candidate": 8000,
-            "answer_feedback": "This is a mainstream response, but demoralizes supporters... where's our Medicare for All, papa?"
+            "answer_feedback": "Some of the more moderate Democrats are happy to hear this. The people who've been coming to your events since 2018 to hear you talk about universal healthcare are a little perplexed... where's our Medicare for All, papa?"
         }
     },
     {
@@ -25558,7 +25558,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16086,
             "candidate": 8000,
-            "answer_feedback": "You amass a grassroots army that makes up some ground... decent moolah..."
+            "answer_feedback": "The emails bring in enough moolah to buy some more airtime, and the volunteers are out knocking doors again. The outside groups still have you beat on TV, but the campaign's in considerably better shape than it was a week ago."
         }
     },
     {
@@ -25666,7 +25666,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16113,
             "candidate": 8000,
-            "answer_feedback": "Powerful attack and tying prices to the Iran war that Rogers is supporting is superb... you might be the only one \"winning\" this election! Hahah! ..."
+            "answer_feedback": "It's a pretty good exchange for you. Rogers wants to talk about the threat from Iran, but he's the one stuck defending a war while gas back home is approaching five dollars... you might be the only one "winning" this election!"
         }
     },
     {
@@ -25972,7 +25972,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16190,
             "candidate": 8000,
-            "answer_feedback": "Modest crowds, but you earn local press and some crossover support up in the north!"
+            "answer_feedback": "Modest crowds, but you earn some decent coverage in the local papers. You hear the same complaint over and over about how far people have to drive to see a specialist. You even get a few conversations with people who voted Republican last time!"
         }
     },
     {
@@ -25990,7 +25990,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16194,
             "candidate": 8000,
-            "answer_feedback": "Yeahhh. Unfortunately this rings false and alienates your base... guess y'all don't have as much in common as you thought, boah..."
+            "answer_feedback": "Yeahhh. Unfortunately, this rings false and alienates your base... guess y'all don't have as much in common as you thought, boah..."
         }
     },
     {
@@ -26008,7 +26008,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16199,
             "candidate": 8000,
-            "answer_feedback": "You seem above the fray and not affected by this abrupt endorsement... good... what a weird situation..."
+            "answer_feedback": "Stevens' own chief of staff resigns, and a good number of Michigan Democrats are already telling the press what they think of her decision. You leave them to it and go back to talking about costs. What a weird situation..."
         }
     },
     {
@@ -26017,7 +26017,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16201,
             "candidate": 8000,
-            "answer_feedback": "Top 10 Anime Betrayals! The anger pleases the wrathful base but may alienate moderates. It's better to try to stay calm and win 'em over."
+            "answer_feedback": "Top 10 Anime Betrayals! Your supporters are furious with her. Unfortunately, there are still plenty of Democrats who voted for Stevens in August, and the Rogers campaign is happy to get another round of coverage out of your quarrel with her two days before the election."
         }
     },
     {
@@ -26026,7 +26026,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16203,
             "candidate": 8000,
-            "answer_feedback": "The rallies seem to be a pretty good success, deflecting any blows from the Stevens endorsement! Welly doney!"
+            "answer_feedback": "The rallies go pretty well. With Whitmer and Peters out asking Democrats to vote for you, there's a lot less doubt over where the party leadership stands. The cameras have something other than Stevens and Rogers to cover now. Welly doney!"
         }
     },
     {
@@ -26071,7 +26071,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16206,
             "candidate": 8000,
-            "answer_feedback": ""
+            "answer_feedback": "Your team makes one last push to get Detroit out to vote. We'll see how it goes on Tuesday..."
         }
     },
     {
@@ -26080,7 +26080,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16207,
             "candidate": 8000,
-            "answer_feedback": ""
+            "answer_feedback": "Your campaign makes one last push in Macomb and Oakland, hoping to win over those who are still on the fence. We'll see on Tuesday..."
         }
     },
     {
@@ -26089,7 +26089,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16208,
             "candidate": 8000,
-            "answer_feedback": ""
+            "answer_feedback": "Your campaign gives Grand Rapids and the rest of West Michigan some last-minute attention. Let's see if it pays off on Tuesday..."
         }
     },
     {
@@ -26098,7 +26098,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16209,
             "candidate": 8000,
-            "answer_feedback": ""
+            "answer_feedback": "You spend the last stretch of the campaign getting your message out to small-town Michigan. Let's see how our country brothers vote on Tuesday..."
         }
     }
 ];
