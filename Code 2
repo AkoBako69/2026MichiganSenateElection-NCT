@@ -84,7 +84,7 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 16157,
         "fields": {
-            "description": "Mike Rogers has declined to attend the first debate at FOX 2, leaving you on the schedule alone! Your team is divided about whether to show up and make the case or skip it too. The station says the audience will be large. You could do something juicy here..."
+            "description": "Mike Rogers has declined to attend the first debate at FOX 2, leaving you on the schedule alone! You've been prepping for a debate with the guy, and now you're gonna have to figure out what to do with the time. Your team is divided about whether to show up and make the case or skip it too. The station says the audience will be large. You could do something juicy here..."
         }
     },
     {
@@ -110,16 +110,23 @@ campaignTrail_temp.questions_json = [
     },
     {
         "model": "campaign_trail.question",
+        "pk": 108000,
+        "fields": {
+            "description": "You're out in Saline, where folks are still fighting over that big data center going up in the township. Rogers is calling for a one-year moratorium on new ones, and a woman asks if her electric bill is gonna go up because of all this AI stuff... whaddya tell her?"
+        }
+    },
+    {
+        "model": "campaign_trail.question",
         "pk": 16112,
         "fields": {
-            "description": "First debate, Grand Rapids! Rogers... actually shows up. Gas prices are climbing toward five dollars as the war with Iran drags on, and diesel costs are lifting grocery prices. Big Rogers says Iran must be stopped and warns that a nuclear Iran would send prices even higher! A moderator asks you to explain how you would bring prices down..."
+            "description": "First debate, Grand Rapids! Rogers... actually shows up. After weeks of hearing the guy in his TV ads, here he is a few feet away from you. Gas prices are climbing toward five dollars as the war with Iran drags on, and diesel costs are lifting grocery prices. Big Rogers says Iran must be stopped and warns that a nuclear Iran would send prices even higher! A moderator asks you to explain how you would bring prices down..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 16121,
         "fields": {
-            "description": "The same moderator asks whether you'd support a temporary suspension of Michigan's gas tax, an idea Rogers has also floated. With prices where they are, there's considerable appetite for the idea, though critics warn it would drain money from road repair. Where do you stand?"
+            "description": "The same moderator asks whether you'd support a temporary suspension of Michigan's gas tax, an idea Rogers has also floated. With prices where they are, there's considerable appetite for the idea, though critics warn it would drain money from road repair. And Lord knows we've got enough potholes in Michigan as it is. Where do you stand?"
         }
     },
     {
@@ -154,21 +161,21 @@ campaignTrail_temp.questions_json = [
         "model": "campaign_trail.question",
         "pk": 16164,
         "fields": {
-            "description": "The final debate! Mike Rogers questions whether you could even obtain a Senate security clearance and brings up the Muslim Brotherhood... yikes! The moment races across social media, and your staff wants a clear response before the next news cycle..."
+            "description": "The final debate! Mike Rogers questions whether you could even obtain a Senate security clearance and brings up the Muslim Brotherhood... yikes! There's some murmuring in the audience as the moderator gives you the floor. The moment races across social media, and your staff wants a clear response before the next news cycle..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 16173,
         "fields": {
-            "description": "During the debate, Mike Rogers directly appeals to people who voted for Haley Stevens in the primary, saying they do not belong in a party that has moved left. Your internal polling shows a small but meaningful group of Stevens voters leaning his way! You have just a few minutes to take 'em back..."
+            "description": "During the debate, Mike Rogers directly appeals to people who voted for Haley Stevens in the primary, saying they do not belong in a party that has moved left. Feels a little like it's August all over again, huh? Your internal polling shows a small but meaningful group of Stevens voters leaning his way! You have just a few minutes to take 'em back..."
         }
     },
     {
         "model": "campaign_trail.question",
         "pk": 16180,
         "fields": {
-            "description": "The debate is closing up, and you get 60 seconds for a closing statement. It could be the most-watched minute of the campaign. Speak wisely, my boy..."
+            "description": "The debate is closing up, and you get 60 seconds for a closing statement. No more back and forth with Rogers, just you looking into the camera for a minute. It could be the most-watched minute of the campaign. Speak wisely, my boy..."
         }
     },
     {
@@ -633,6 +640,30 @@ campaignTrail_temp.answers_json = [
         "fields": {
             "question": 16103,
             "description": "I'm going to hold two listening sessions, one in Dearborn and one in Oakland County, and I'll hear from everyone before I say more. These communities are both part of Michigan. I want everyone at the table."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 108001,
+        "fields": {
+            "question": 108000,
+            "description": "Look, if you're gonna build a data center here, it needs to be built with union labor, it shouldn't touch our water, and it sure as hell shouldn't raise our electric bills. The company needs to sign an agreement with the community and face penalties if it breaks that agreement. I'll fight to put those requirements into federal law."
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 108002,
+        "fields": {
+            "question": 108000,
+            "description": "I'd support a moratorium on new data centers in Michigan until we have some real protections in place. A year sounds nice, but what happens if we get to the end of that year and still don't have any rules?"
+        }
+    },
+    {
+        "model": "campaign_trail.answer",
+        "pk": 108003,
+        "fields": {
+            "question": 108000,
+            "description": "I'd let the towns decide whether they want 'em. In Washington, I'll work to make sure the companies pay for any new power infrastructure they need. I don't think the federal government ought to be telling Saline what it can and can't build."
         }
     },
     {
@@ -11749,6 +11780,66 @@ campaignTrail_temp.answer_score_global_json = [
             "affected_candidate": 8001,
             "global_multiplier": -0.0012
         }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 108020,
+        "fields": {
+            "answer": 108001,
+            "candidate": 8000,
+            "affected_candidate": 8000,
+            "global_multiplier": 0.0032
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 108021,
+        "fields": {
+            "answer": 108001,
+            "candidate": 8000,
+            "affected_candidate": 8001,
+            "global_multiplier": -0.0008
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 108022,
+        "fields": {
+            "answer": 108002,
+            "candidate": 8000,
+            "affected_candidate": 8000,
+            "global_multiplier": 0.0012
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 108023,
+        "fields": {
+            "answer": 108002,
+            "candidate": 8000,
+            "affected_candidate": 8001,
+            "global_multiplier": 0.0002
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 108024,
+        "fields": {
+            "answer": 108003,
+            "candidate": 8000,
+            "affected_candidate": 8000,
+            "global_multiplier": -0.0018
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_global",
+        "pk": 108025,
+        "fields": {
+            "answer": 108003,
+            "candidate": 8000,
+            "affected_candidate": 8001,
+            "global_multiplier": 0.0006
+        }
     }
 ];
 
@@ -13118,6 +13209,48 @@ campaignTrail_temp.answer_score_issue_json = [
             "answer": 16187,
             "issue": 47,
             "issue_score": -0.52,
+            "issue_importance": 0.65,
+            "affected_candidate": null,
+            "affected_candidate_shift": 0,
+            "affected_state": null,
+            "affected_state_shift": 0
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 108030,
+        "fields": {
+            "answer": 108001,
+            "issue": 47,
+            "issue_score": -0.56,
+            "issue_importance": 0.65,
+            "affected_candidate": null,
+            "affected_candidate_shift": 0,
+            "affected_state": null,
+            "affected_state_shift": 0
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 108031,
+        "fields": {
+            "answer": 108002,
+            "issue": 47,
+            "issue_score": -0.67,
+            "issue_importance": 0.65,
+            "affected_candidate": null,
+            "affected_candidate_shift": 0,
+            "affected_state": null,
+            "affected_state_shift": 0
+        }
+    },
+    {
+        "model": "campaign_trail.answer_score_issue",
+        "pk": 108032,
+        "fields": {
+            "answer": 108003,
+            "issue": 47,
+            "issue_score": -0.24,
             "issue_importance": 0.65,
             "affected_candidate": null,
             "affected_candidate_shift": 0,
@@ -26100,6 +26233,33 @@ campaignTrail_temp.answer_feedback_json = [
             "candidate": 8000,
             "answer_feedback": "You spend the last stretch of the campaign getting your message out to small-town Michigan. Let's see how our country brothers vote on Tuesday..."
         }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 108010,
+        "fields": {
+            "answer": 108001,
+            "candidate": 8000,
+            "answer_feedback": "Wowee, Big Tech gets to pay its own electric bill! The woman likes that, and the union guys are pretty happy you haven't forgotten about them either."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 108011,
+        "fields": {
+            "answer": 108002,
+            "candidate": 8000,
+            "answer_feedback": "Yeahh, plenty of folks here want a pause, but so does Big Rogers! They're gonna wanna know what those protections actually are, akhi..."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 108012,
+        "fields": {
+            "answer": 108003,
+            "candidate": 8000,
+            "answer_feedback": "Erm... the township already tried saying no to the data center. The folks here were kinda hoping to get some help from Washington on that one.."
+        }
     }
 ];
 
@@ -26688,6 +26848,7 @@ endingPicker = (out, totv, aa, quickstats) => {
 
 //#startcode
 campaignTrail_temp.cyoa = true;
+campaignTrail_temp.global_parameter_json[0].fields.question_count = campaignTrail_temp.questions_json.length;
 campaignTrail_temp.election_json[0].fields.has_visits = 0;
 campaignTrail_temp.election_json[0].fields.winning_electoral_vote_number = 42;
 campaignTrail_temp.player_visits = [];
