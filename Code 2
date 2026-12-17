@@ -25745,7 +25745,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16099,
             "candidate": 8000,
-            "answer_feedback": "The attacks go unanswered and marinate. You may come off as dismissive, especially to supporters who want to see someone stand up for themselves and others facing religious discrimination. Akhi, don't let them just talk! "
+            "answer_feedback": "The attacks go unanswered and marinate. You may come off as dismissive, especially to supporters who want to see someone stand up for themselves and others facing religious discrimination. Akhi, don't let them just talk!"
         }
     },
     {
@@ -25889,7 +25889,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16135,
             "candidate": 8000,
-            "answer_feedback": "The reaction is pretty mixed, some attendees are indeed more focused on the price of eggs or something, but advocates worry that saying the issue has 'already been settled' makes it sound less urgent. "
+            "answer_feedback": "The reaction is pretty mixed, some attendees are indeed more focused on the price of eggs or something, but advocates worry that saying the issue has 'already been settled' makes it sound less urgent."
         }
     },
     {
@@ -25898,7 +25898,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16137,
             "candidate": 8000,
-            "answer_feedback": "The crowd is filled with cheers and 'yeahs' as you turn the question to Big Rogers! A few in the hall, though, know you basically dodged and would rather hear YOU talk about your own plans. Ayyy, that don't matter though! Answer the question, Rogers!"
+            "answer_feedback": "The crowd is filled with cheers and 'Yeahs!' as you turn the question to Big Rogers! A few in the hall, though, know you basically dodged and would rather hear YOU talk about your own plans. Ayyy, that don't matter though! Answer the question, Rogers!"
         }
     },
     {
@@ -25952,7 +25952,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16151,
             "candidate": 8000,
-            "answer_feedback": "A compromise that draws quite mixed reactions. I guess it's nice to stand on it, but tweak it a bit to fit your ideas.  "
+            "answer_feedback": "A compromise that draws quite mixed reactions. I guess it's nice to stand on it, but tweak it a bit to fit your ideas."
         }
     },
     {
@@ -26087,7 +26087,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16185,
             "candidate": 8000,
-            "answer_feedback": "Your final appeal receives a strong round of applause, with that phrase “a Senate that works for you, not for power” drawing some nice attention. Online, the “Your vote is your voice” line becomes a prominent part of the post-debate conversation. Let's go win this."
+            "answer_feedback": "Your final appeal receives a strong round of applause, with that phrase 'a Senate that works for you, not for power' drawing some nice attention. Online, the 'Your vote is your voice' line becomes a prominent part of the post-debate conversation. Let's go win this."
         }
     },
     {
@@ -26168,7 +26168,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16211,
             "candidate": 8000,
-            "answer_feedback": "Your golden voice mixed with an optimistic closing like this may win over late deciders. The statement, "Your vote is your voice' plays in every voter's brain. Let's go win this!"
+            "answer_feedback": "Your golden voice mixed with an optimistic closing like this may win over late deciders. The statement, 'Your vote is your voice' plays in every voter's brain. Let's go win this!"
         }
     },
     {
