@@ -815,7 +815,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16153,
         "fields": {
             "question": 16148,
-            "description": "I'd... support the SAVE Act. We need to make sure our elections are secure and trusted. Everyone should be able to see that the system works. Democracy needs things like this to protect it."
+            "description": "Honestly, I'd support the SAVE Act. We need to make sure our elections are secure and trusted. Everyone should be able to see that the system works. Democracy needs things like this to protect it."
         }
     },
     {
@@ -959,7 +959,7 @@ campaignTrail_temp.answers_json = [
         "pk": 16194,
         "fields": {
             "question": 16189,
-            "description": "I'll talk about culture-war issues to connect with rural voters and show I'm not who they've been told I am. We have more in common than people think. I'm going to meet them where they are."
+            "description": "I'll talk about culture-war issues to connect with rural voters and show I'm not who they've been told I am. I think I have more in common with them than they think! I'm going to meet them where they are."
         }
     },
     {
@@ -25871,7 +25871,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16131,
             "candidate": 8000,
-            "answer_feedback": "City women will love this! The country girls though might pout..."
+            "answer_feedback": "The town hall erupts with strong applause, especially from youngsters who appreciate your commitment to defending Michigan's vote. They're eager to hear what specific legislation you would support in the Senate!"
         }
     },
     {
@@ -25880,7 +25880,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16133,
             "candidate": 8000,
-            "answer_feedback": "Aww... this respectful tone may persuade some moderates..."
+            "answer_feedback": "Aww..the audience responds with vary warm applause, some cooing at your soft words. Though, some reproductive-rights advocates would've appreciated a stronger emphasis on protecting access."
         }
     },
     {
@@ -25889,7 +25889,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16135,
             "candidate": 8000,
-            "answer_feedback": "Yeah, I guess this stays on message but leaves an issue blank."
+            "answer_feedback": "The reaction is pretty mixed, some attendees are indeed more focused on the price of eggs or something, but advocates worry that saying the issue has 'already been settled' makes it sound less urgent. "
         }
     },
     {
@@ -25898,7 +25898,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16137,
             "candidate": 8000,
-            "answer_feedback": "Oh okay! Pushing on Big Rogers! This actually might not work too bad..."
+            "answer_feedback": "The crowd is filled with cheers and 'yeahs' as you turn the question to Big Rogers! A few in the hall, though, know you basically dodged and would rather hear YOU talk about your own plans. Ayyy, that don't matter though! Answer the question, Rogers!"
         }
     },
     {
@@ -25907,7 +25907,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16140,
             "candidate": 8000,
-            "answer_feedback": "Latino and urban voters mobilize behind you! Bad ICE! Reform might be best here."
+            "answer_feedback": "Latino and urban voters mobilize behind you! Bad ICE! Reform might be the best idea here, especially considering the people who just want a balance."
         }
     },
     {
@@ -25916,7 +25916,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16142,
             "candidate": 8000,
-            "answer_feedback": "The base cheers but holy, the swing and rurals are gonna recoil!"
+            "answer_feedback": "The base cheers, but holy, the swing and rurals are gonna recoil! Lots have questions about what would replace the agency... how would border security be handled then... do we NEED to abolish it completely, akhi?"
         }
     },
     {
@@ -25925,7 +25925,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16144,
             "candidate": 8000,
-            "answer_feedback": "Quite the narrow path on a polarizing issue, okay. But it's good, good."
+            "answer_feedback": "Quite the narrow path, but it's a good answer. Some question how one would distinguish criminal activity from immigration violations, but yeah. Nobody wants someone who's been living here for 20 years to randomly get booted..."
         }
     },
     {
@@ -25934,7 +25934,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16146,
             "candidate": 8000,
-            "answer_feedback": "This looks pretty passive for someone like you. Talk about da problems."
+            "answer_feedback": "This looks pretty passive for someone like you. Most will see this as a dodge on an important question. Why not talk about da problems?"
         }
     },
     {
@@ -25943,7 +25943,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16149,
             "candidate": 8000,
-            "answer_feedback": "Simply energizes the base! Some independents might be uneasy though..."
+            "answer_feedback": "Jyd. Quick and easy. You don't flip-flop and stand on your point to nay the SAVE Act. They're still eager to see what safeguards you WILL think about, though."
         }
     },
     {
@@ -25952,7 +25952,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16151,
             "candidate": 8000,
-            "answer_feedback": "A compromise that draws quite mixed reactions, overall for the good though."
+            "answer_feedback": "A compromise that draws quite mixed reactions. I guess it's nice to stand on it, but tweak it a bit to fit your ideas.  "
         }
     },
     {
@@ -25961,7 +25961,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16153,
             "candidate": 8000,
-            "answer_feedback": "Your coalition is... confused? Are you Abdul El-Sayed? Are you?!"
+            "answer_feedback": "Your coalition is... confused? Are you Abdul El-Sayed? Are you?! You claimed to oppose the SAVE Act; why are you changing your position now? 🩴🩴"
         }
     },
     {
@@ -25970,7 +25970,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16155,
             "candidate": 8000,
-            "answer_feedback": "Yeah, stay on point, but the issue is now Rogers' to define! Solutions!"
+            "answer_feedback": "Yeah, again it's very nice to stay on point, but now the issue is Rogers' to define! Solutions! He could've just stole yo' chains!"
         }
     },
     {
@@ -25979,7 +25979,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16158,
             "candidate": 8000,
-            "answer_feedback": "Some solid free airtime and Rogers looks like he's evading! Not a good look for Big Rogers, missing first period."
+            "answer_feedback": "Some solid free airtime for you to just stand there, and...actually be there! Rogers looks like he's evading! Not a good look for him, missing first period."
         }
     },
     {
@@ -25988,7 +25988,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16160,
             "candidate": 8000,
-            "answer_feedback": "La fairs... but c'mon, this could be some free airtime and a big up against Rogers!"
+            "answer_feedback": "La fairs… but c'mon, this could be some free airtime and a big up against your opponent! A true gamer wouldn't miss out on free points..."
         }
     },
     {
@@ -25997,7 +25997,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16161,
             "candidate": 8000,
-            "answer_feedback": "Very dramatic, akhi. Critics may call it a stunt. Of course, it's good for you anyway though, the fact you showed up and he didn't."
+            "answer_feedback": "Very dramatic, Akhi. Hahah. Our very own comedian! Critics may call it a stunt. Of course, it's good for you anyway, though, the fact that you showed up and he didn't."
         }
     },
     {
@@ -26114,7 +26114,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16192,
             "candidate": 8000,
-            "answer_feedback": "Your base turnout definitely improves... but... the north... it slips away! But will it really matter that much? Probably not."
+            "answer_feedback": "Your base turnout definitely will improve... but... the north... the horror... it slips away! But will it really matter that much on Tuesday? Probably not."
         }
     },
     {
@@ -26123,7 +26123,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16194,
             "candidate": 8000,
-            "answer_feedback": "Yeahhh. Unfortunately, this rings false and alienates your base... guess y'all don't have as much in common as you thought, boah..."
+            "answer_feedback": "Yeahhh... Unfortunately, this thought rings false and alienates up in the North. When you meet them up in Missaukee, ONE transgender rights question makes the whole town hall get rowdy... guess y'all don't have as much in common as you thought, akhi..."
         }
     },
     {
@@ -26132,7 +26132,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16196,
             "candidate": 8000,
-            "answer_feedback": "Okayyy, I think this friendly approach may earn some respect, but will it be enough to turn 'em out?"
+            "answer_feedback": "Okayyy, I think this friendly approach may earn some respect from them, but will it be enough to turn 'em out in your favor?"
         }
     },
     {
@@ -26168,7 +26168,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16211,
             "candidate": 8000,
-            "answer_feedback": "An optimistic closing that may win late deciders... let's go win this..."
+            "answer_feedback": "Your golden voice mixed with an optimistic closing like this may win over late deciders. The statement, "Your vote is your voice' plays in every voter's brain. Let's go win this!"
         }
     },
     {
@@ -26177,7 +26177,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16213,
             "candidate": 8000,
-            "answer_feedback": "Rallies the base. This is our moment!"
+            "answer_feedback": "Simple, quick, done. You rally your base to spring into action and claim the ballots. Voters, Assemble!"
         }
     },
     {
@@ -26186,7 +26186,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16215,
             "candidate": 8000,
-            "answer_feedback": "It's a decent closing but it may under-use the momentum you have..."
+            "answer_feedback": "It's a decent closing, but it may underuse the momentum you have. Give them something to think about when waiting in line, something to hold onto.."
         }
     },
     {
@@ -26195,7 +26195,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16217,
             "candidate": 8000,
-            "answer_feedback": "A unity message that will definitely mobilize along party lines... the turnout will go crazy..."
+            "answer_feedback": "A unity message that will definitely mobilize along party lines. Bring your uncle, bring your brother, bring your sister, bring your momma! The turnout will go crazy..."
         }
     },
     {
@@ -26204,7 +26204,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16206,
             "candidate": 8000,
-            "answer_feedback": "Your team makes one last push to get Detroit out to vote. We'll see how it goes on Tuesday..."
+            "answer_feedback": "An army of your team makes one last push to get Detroit out to vote. It's most certainly one of the most important places to turn out, but was it the right choice to focus strictly on it?"
         }
     },
     {
@@ -26213,7 +26213,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16207,
             "candidate": 8000,
-            "answer_feedback": "Your campaign makes one last push in Macomb and Oakland, hoping to win over those who are still on the fence. We'll see on Tuesday..."
+            "answer_feedback": "Your campaign makes one last push in Macomb and Oakland, hoping to win over those who are still on the fence. Troy is filled to the brim with ads and mail! We'll see on Tuesday how that turns out.."
         }
     },
     {
@@ -26231,7 +26231,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16209,
             "candidate": 8000,
-            "answer_feedback": "You spend the last stretch of the campaign getting your message out to small-town Michigan. Let's see how our country brothers vote on Tuesday..."
+            "answer_feedback": "You spend the last stretch of the campaign getting your message out to small-town Michigan, hoping they somehow change their minds to cross over. Let's see how our country brothers vote on Tuesday..."
         }
     },
     {
