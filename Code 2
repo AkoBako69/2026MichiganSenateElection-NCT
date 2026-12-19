@@ -26033,7 +26033,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16171,
             "candidate": 8000,
-            "answer_feedback": "Rogers attempts to get the last word, insisting that voters deserve answers rather than dismissal. Most actually are curious about why you didn't address it, invested in what you're hiding. I feel like a lot of people are searching on Google "El-Sayed Muslim Brotherhood." right now..."
+            "answer_feedback": "Rogers attempts to get the last word, insisting that voters deserve answers rather than dismissal. Most actually are curious about why you didn't address it, invested in what you're hiding. I feel like a lot of people are searching on Google 'El-Sayed Muslim Brotherhood.' right now..."
         }
     },
     {
