@@ -25403,7 +25403,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16012,
             "candidate": 8000,
-            "answer_feedback": "I dunno, akhi..I'd be careful with this typa confidence. You think they'll just all get along without you putting in the work? Sorry Stevens supporters and other voters who weren't fully behind you in the primary may still need some convincing that there's a place for them in your campaign."
+            "answer_feedback": "I dunno, akhi..I'd be careful with this typa confidence. You think they'll just all get along without you putting in the work? Sorry Stevens supporters and other voters who weren't fully behind you in the primary may still need some convincing that there's a place for them in your campaign. It certainly won't happen on its own."
         }
     },
     {
@@ -25430,7 +25430,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16020,
             "candidate": 8000,
-            "answer_feedback": "This approach draws out mediocre crowds but has a much wider reach. Their names will, obviously, attract lots of attention, but some might not be so enthusiastic about seeing national figures all over the campaign trail.."
+            "answer_feedback": "Their names will, obviously, attract lots of attention, but some might not be so enthusiastic about seeing national figures all over the campaign trail. The publicity is useful, but isn't necessarily translating into enthusiasm."
         }
     },
     {
@@ -25835,7 +25835,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16122,
             "candidate": 8000,
-            "answer_feedback": "The audience responds warmly to your support for a gas-tax pause. Rogers agrees with the proposal but challenges your suggestion that corporate contributions can make up for the lost road funding. How quickly could that money actually reach Michigan? He just gives you something to think about, I guess."
+            "answer_feedback": "You offer a concrete proposal: temporarily pause the gas tax while finding another way to support road repairs. Rogers agrees with the proposal but challenges your suggestion that corporate contributions can make up for the lost road funding. How quickly could that money actually reach Michigan? He just gives you something to think about, I guess."
         }
     },
     {
@@ -25844,7 +25844,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16124,
             "candidate": 8000,
-            "answer_feedback": "The audience is pretty divided, some applauding your rejection of what they see as a short political fix. Others though are disappointed that you're dismissing something that could offer immediate relief at the pump. Rogers quickly jumps in, accusing you of putting road budgets ahead of families struggling with rising costs. Was this the best answer, Akhi? Maybe not.."
+            "answer_feedback": "Viewers are pretty divided: some applauding your rejection of what they see as a short political fix, but others are disappointed that you're dismissing something that could offer immediate relief at the pump. Rogers quickly jumps in, accusing you of putting road budgets ahead of families struggling with rising costs. Maybe you needed a little more reassurance for drivers."
         }
     },
     {
@@ -25853,7 +25853,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16126,
             "candidate": 8000,
-            "answer_feedback": "The audience with noticeable interest, particularly from people who appreciate the idea of direct assistance instead of a broad tax cut. Rogers challenges you to explain who would qualify for the rebate and how it would be funded, arguing that families need more than another promise from Washington. Good alternative man.."
+            "answer_feedback": "A way to press household costs without cutting into road funding... neat.  Rogers challenges you to explain who would qualify for the rebate and how it would be funded, arguing that families need more than another promise from Washington. I guess the idea is clear; the implementation needs to be just as clear too."
         }
     },
     {
@@ -25862,7 +25862,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16128,
             "candidate": 8000,
-            "answer_feedback": "The audience gives a confused reaction, most looking for a clearer position.  Rogers takes advantage of the hesitation, arguing that you've proposed a rebate without knowing how it would work or who would receive it. He just stole the advantage from you, akhi... always provide an answer; you neva know."
+            "answer_feedback": "Confusion? Rogers gets to present himself as the candidate with a definite position while you're still weighing the options. He just stole your advantage, akhi. There could've been answers here..."
         }
     },
     {
@@ -25880,7 +25880,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16133,
             "candidate": 8000,
-            "answer_feedback": "Aww..the audience responds with vary warm applause, some cooing at your soft words. Though, some reproductive-rights advocates would've appreciated a stronger emphasis on protecting access."
+            "answer_feedback": "Aww..the hall responds with vary warm applause, some cooing at your soft words. Though, some reproductive-rights advocates would've appreciated a stronger emphasis on protecting access."
         }
     },
     {
@@ -25988,7 +25988,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16160,
             "candidate": 8000,
-            "answer_feedback": "La fairs… but c'mon, this could be some free airtime and a big up against your opponent! A true gamer wouldn't miss out on free points..."
+            "answer_feedback": "La fairs… but c'mon, this could be some free airtime and an easy opportunity to make your case! A true gamer wouldn't miss out on free points..."
         }
     },
     {
@@ -26006,7 +26006,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16165,
             "candidate": 8000,
-            "answer_feedback": "The audience reacts strongly to your response, with applause breaking out as you reject the accusation and draw a distinction between political disagreement and personal attacks. Rogers appears defensive as the exchange shifts attention toward the nature of his criticism rather than the original security-clearance question. Well done, don't get ragebaited now.."
+            "answer_feedback": "You draw the firm boundary between your public record and personal identity. Rogers can keep pressing the original accusation, but now he also has to explain why he chose to frame it that way. Good job keeping your composure; most people just fall for the ragebait..."
         }
     },
     {
@@ -26015,7 +26015,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16167,
             "candidate": 8000,
-            "answer_feedback": "The audience responds with loud applause and whispers as you shift from defending your identity to offering a public record of your service. Rogers tries to keep the pressure on, questioning whether making your record public actually answers concerns about security clearance eligibility. It's a good response, but some of these 'I'll release my record' plans don't go well."
+            "answer_feedback": "This is a direct way to challenge the accusation, and it gives reporters something concrete to follow up on after the debate. Rogers raises a fair distinction between your general record and the specific security-clearance question, though. If you make a promise like this, be prepared to follow through. Some of these 'I'll release my record' plans don't go well."
         }
     },
     {
@@ -26024,7 +26024,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16169,
             "candidate": 8000,
-            "answer_feedback": "The audience gives a mixed but increasingly supportive reaction, with some applauding your attempt to move the debate back toward everyday concerns. Rogers tries to get one more response out of you, arguing that you're avoiding questions about your background and qualifications. However, several audience members seem ready to move on, particularly as you bring up gas prices and health care. It's an alright response, but it'd be better if you slammed the accusations down so they never erupt again."
+            "answer_feedback": "The exchange doesn't quite go away... but you do manage to change the subject. Rogers, of course, keeps pressing the security-clearance issue, only for the moderator to move the discussion toward healthcare and the economy. That's a relief: those are considerably friendlier subjects for your campaign. Still, the unanswered question gives Rogers something to work with in his closing ads."
         }
     },
     {
@@ -26033,7 +26033,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16171,
             "candidate": 8000,
-            "answer_feedback": "The audience responds with scattered applause, appreciating your refusal to prolong the personal exchange, though some remain curious about the unanswered accusations. Rogers attempts to get the last word, insisting that voters deserve answers rather than dismissal. You keep the debate from being focused on this one accusation, but it lowkey gets viewers wanting to know what you're hiding.."
+            "answer_feedback": "Rogers attempts to get the last word, insisting that voters deserve answers rather than dismissal. Most actually are curious about why you didn't address it, invested in what you're hiding. I feel like a lot of people are searching on Google "El-Sayed Muslim Brotherhood." right now..."
         }
     },
     {
@@ -26042,7 +26042,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16174,
             "candidate": 8000,
-            "answer_feedback": "The audience seems to approve, particularly viewers who appreciate your direct acknowledgment of Stevens's supporters rather than treating them as outsiders. Rogers counters that you're offering broad promises without explaining how your priorities differ from his. This'll certainly bring some Stevens' stans to your side, but the Trump comment might put off some who are more interested in the economy or policies."
+            "answer_feedback": "You make the direct appeal to Stevens's supporters, emphasizing your shared priorities. That's a clear invitation for them to join the campaign! Rogers challenges you to explain what separates your agenda from his, however, and the reference to Trump may not be enough for voters who want to hear more about policy. Give em' a reason to stay..."
         }
     },
     {
@@ -26051,7 +26051,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16176,
             "candidate": 8000,
-            "answer_feedback": "The audience reacts with a mixture of applause and surprise as you shift from a general appeal for unity to a direct criticism of Stevens's campaign financing. Some Stevens supporters actually appreciate your promise to be transparent about policy differences, while others feel the AIPAC remark turns the exchange into a personal attack. Rogers seizes on the comment, accusing you of trying to divide Democratic voters rather than bring them together. You're right about her being scandalous, but you could've just united akhi."
+            "answer_feedback": "Hmmm... some Stevens supporters actually do appreciate your promise to be transparent about policy differences, but that AIPAC remark could make the exchange look personal. Rogers seizes on the comment, accusing you of trying to divide Democratic voters rather than bring them together. I feel you could draw contrasts without letting the conversation become another primary fight, akhi."
         }
     },
     {
@@ -26060,7 +26060,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16178,
             "candidate": 8000,
-            "answer_feedback": "The audience gives a mixed but attentive reaction, with some appreciating your decision to focus on everyday issues rather than continue trading crazy accusations with Rogers. Others question whether you're avoiding the challenge of winning over Stevens supporters who may have different priorities. Rogers attempts to frame your response as a lack of commitment to the party's broader direction, but you just refuse to take the bait. This could be for the best; we'll have to wait and see."
+            "answer_feedback": "You decline to take Rogers's invitation to revisit the primary and return to costs and healthcare. That keeps your message consistent, but it doesn't do much to reassure Stevens supporters who are still deciding whether they belong in your coalition. You don't have to answer every provocation, but a little more acknowledgment of their concerns could help..."
         }
     },
     {
@@ -26069,7 +26069,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16181,
             "candidate": 8000,
-            "answer_feedback": "Your closing statement draws sustained applause, especially when you say that grand statement! 'Money out of politics, money in your pocket.' Internets gonna love that! Rogers looks ready to respond, that cougar, but the moderator thanks both candidates and officially ends the debate..."
+            "answer_feedback": "Perfecto. A finish with a concise summary of your campaign: reduce corporate influence, lower costs, and make healthcare accessible. 'Money out of politics, money in your pocket.' Let's go."
         }
     },
     {
@@ -26078,7 +26078,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16183,
             "candidate": 8000,
-            "answer_feedback": "The audience responds with warm applause as you drive home the golden goal, Medicare for All! It draws support from the working viewers, but some still wonder how the heck you're gonna fund it."
+            "answer_feedback": "You turn the wheel to drive home the golden goal, Medicare for All! It draws support from the working viewers, some still wonder how the heck you're gonna fund it!"
         }
     },
     {
@@ -26087,7 +26087,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16185,
             "candidate": 8000,
-            "answer_feedback": "Your final appeal receives a strong round of applause, with that phrase 'a Senate that works for you, not for power' drawing some nice attention. Online, the 'Your vote is your voice' line becomes a prominent part of the post-debate conversation. Let's go win this."
+            "answer_feedback": "You frame the election as a choice about what the Senate should do and who it should serve. The 'Your vote is your voice' line becomes a prominent part of the post-debate conversation, inspiring turnout. We have a message to carry to the final stretch and conquer!"
         }
     },
     {
@@ -26096,7 +26096,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16187,
             "candidate": 8000,
-            "answer_feedback": "Your criticism draws a noticeable reaction from the audience, with mixed reactions. Some viewers praise the contrast, but negative closings rarely persuade well akhi. Stay positive!"
+            "answer_feedback": "An end with criticizing Rogers' record, offering voters a different direction. I'm sure the contrast is clear akhi, a final appeal usually benefits from giving voters something positive to charge with, not just someone to vote against. Positivity!"
         }
     },
     {
