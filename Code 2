@@ -26105,7 +26105,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16190,
             "candidate": 8000,
-            "answer_feedback": "Modest crowds, but you earn some decent coverage in the local papers. You hear the same complaint over and over about how far people have to drive to see a specialist. You even get a few conversations with people who voted Republican last time!"
+            "answer_feedback": "The tour doesn't exactly draw enormous crowds, but it gives you something more valuable than a packed rally. You hear the same complaint over and over about how far people have to drive to see a specialist. You even get a few conversations with people who voted Republican last time! Not a bad day's work..."
         }
     },
     {
@@ -26114,7 +26114,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16192,
             "candidate": 8000,
-            "answer_feedback": "Your base turnout definitely will improve... but... the north... the horror... it slips away! But will it really matter that much on Tuesday? Probably not."
+            "answer_feedback": "Your strongest soldiers appreciate the extra support, and turnout looks healthy in your strongholds. Northern Michigan, on the other hand, is untouched; it couldn't hurt just giving voters a reason to consider you. Will it matter on Tuesday though? Maybe not."
         }
     },
     {
@@ -26132,7 +26132,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16196,
             "candidate": 8000,
-            "answer_feedback": "Okayyy, I think this friendly approach may earn some respect from them, but will it be enough to turn 'em out in your favor?"
+            "answer_feedback": "A quieter approach like this seems to work nicely. No camera crew or scripted speech, you look very convincing to these northerners."
         }
     },
     {
@@ -26141,7 +26141,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16199,
             "candidate": 8000,
-            "answer_feedback": "Stevens' own chief of staff resigns, and a good number of Michigan Democrats are already telling the press what they think of her decision. You leave them to it and go back to talking about costs. What a weird situation..."
+            "answer_feedback": "Stevens' own chief of staff resigns, and a good number of Michigan Democrats are already telling the press what they think of her decision. You leave them to it and go back to talking about costs. What an odd situation..."
         }
     },
     {
@@ -26150,7 +26150,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16201,
             "candidate": 8000,
-            "answer_feedback": "Top 10 Anime Betrayals! Your supporters are furious with her. Unfortunately, there are still plenty of Democrats who voted for Stevens in August, and the Rogers campaign is happy to get another round of coverage out of your quarrel with her two days before the election."
+            "answer_feedback": "Top 10 Anime Betrayals! Your supporters are furious with her. Unfortunately, there are still plenty of Democrats who voted for Stevens in August, and the Rogers campaign is happy to get another round of coverage out of your quarrel with her two days before the election..."
         }
     },
     {
@@ -26159,7 +26159,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16203,
             "candidate": 8000,
-            "answer_feedback": "The rallies go pretty well. With Whitmer and Peters out asking Democrats to vote for you, there's a lot less doubt over where the party leadership stands. The cameras have something other than Stevens and Rogers to cover now. Welly doney!"
+            "answer_feedback": "With Whitmer and Peters out asking Democrats to vote for you, there's a lot less doubt over where the party leadership stands. The cameras have something other than Stevens and Rogers to cover now. More importantly, the campaign can spend its last weekend talking about what it wants to accomplish rather than defending internal divisions. Welly doney!"
         }
     },
     {
@@ -26168,7 +26168,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16211,
             "candidate": 8000,
-            "answer_feedback": "Your golden voice mixed with an optimistic closing like this may win over late deciders. The statement, 'Your vote is your voice' plays in every voter's brain. Let's go win this!"
+            "answer_feedback": "Your golden voice mixed with an optimistic closing like this can reach beyond your strongest soldiers. 'Your vote is your voice' plays in every voter's brain. Let's go win this!"
         }
     },
     {
@@ -26177,7 +26177,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16213,
             "candidate": 8000,
-            "answer_feedback": "Simple, quick, done. You rally your base to spring into action and claim the ballots. Voters, Assemble!"
+            "answer_feedback": "Simple, quick, and easy. You rally your base to spring into action and claim the ballots. Voters, Assemble!"
         }
     },
     {
@@ -26186,7 +26186,7 @@ campaignTrail_temp.answer_feedback_json = [
         "fields": {
             "answer": 16215,
             "candidate": 8000,
-            "answer_feedback": "It's a decent closing, but it may underuse the momentum you have. Give them something to think about when waiting in line, something to hold onto.."
+            "answer_feedback": "It's a decent closing, but it may underuse the momentum you have. Give them something to think about when waiting in line—a little more urgency."
         }
     },
     {
