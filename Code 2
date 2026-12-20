@@ -26260,6 +26260,33 @@ campaignTrail_temp.answer_feedback_json = [
             "candidate": 8000,
             "answer_feedback": "Erm... the township already tried saying no to the data center. The folks here were kinda hoping to get some help from Washington on that one.."
         }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 108010,
+        "fields": {
+            "answer": 108001,
+            "candidate": 8000,
+            "answer_feedback": "Wowee, Big Tech gets to pay its own electric bill! The woman likes that, and the union guys are pretty happy you haven't forgotten about them either."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 108011,
+        "fields": {
+            "answer": 108002,
+            "candidate": 8000,
+            "answer_feedback": "Yeahh, plenty of folks here want a pause, but so does Big Rogers! They're gonna wanna know what those protections actually are, akhi..."
+        }
+    },
+    {
+        "model": "campaign_trail.answer_feedback",
+        "pk": 108012,
+        "fields": {
+            "answer": 108003,
+            "candidate": 8000,
+            "answer_feedback": "Erm... the township already tried saying no to the data center. The folks here were kinda hoping to get some help from Washington on that one.."
+        }
     }
 ];
 
