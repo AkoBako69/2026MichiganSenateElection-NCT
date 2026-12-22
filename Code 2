@@ -27396,6 +27396,33 @@ cyoAdventure = function (a) {
     // [JETS_CYOA_BRANCHING_END]
 }
 
+
+const buildMidtermScorecard = (marginPct) => {
+    const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
+    
+
+    const t = (marginPct + 1.0) / 8.1;
+    
+    const houseSeats = clamp(Math.round(20 + 20 * t), -15, 65);
+    const senateSeats = clamp(Math.round(3 + 4 * t), -3, 10);
+    const govSeats = clamp(Math.round(3 + 1 * t), -2, 7);
+    const sign = (n) => (n > 0 ? "+" + n : String(n));
+
+    return {
+        title: "2026 UNITED STATES MIDTERM ELECTION RESULTS",
+        subtitle: "Elsewhere inside the Land of the Free..",
+        image: "https://www.aljazeera.com/wp-content/uploads/2026/11/AFP__20261104__D6CD4FY__v1__HighRes__UsVoteGeorgia-1793783605.jpg?fit=1170%2C780&quality=80",
+        content:
+            "<p>Let's see if the political winds that carried you to this result in Michigan blew the same way everywhere else!:</p>" +
+            "<ul>" +
+            "<li>U.S. Senate: Democrats net " + sign(senateSeats) + " seats elsewhere</li>" +
+            "<li>U.S. House: Democrats net " + sign(houseSeats) + " seats</li>" +
+            "<li>Governor\u2019s races: " + Math.abs(govSeats) + " state" + (Math.abs(govSeats) === 1 ? "" : "s") + " flip " + (govSeats >= 0 ? "from Republican to Democratic" : "from Democratic to Republican") +
+            "</li>" +
+            "</ul>"
+    };
+};
+
 const computePV = () => {
     try {
         const T = campaignTrail_temp;
@@ -27456,6 +27483,14 @@ const computePV = () => {
                 T.endingSlides = T.endingSlides.filter((s, i) => i === 0 || !skip.has((s.title || "") + "||" + (s.content || "")));
             }
         } catch (err) { console.warn("extra-slide filter skipped", err); }
+
+        // append the fictional "rest of the country" midterm scorecard, if we have a real popular-vote margin to scale it from
+        try {
+            if (pv && Array.isArray(campaignTrail_temp.endingSlides)) {
+                campaignTrail_temp.endingSlides.push(buildMidtermScorecard(pv.margin));
+            }
+        } catch (err) { console.warn("midterm scorecard skipped", err); }
+
         return html;
     };
 })();
