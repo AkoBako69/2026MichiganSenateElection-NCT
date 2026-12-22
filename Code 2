@@ -27420,8 +27420,46 @@ const computePV = () => {
 // Kept OUTSIDE the ending-editor block so it survives re-exports from the ending editor.
 (function () {
     const baseEndingPicker = endingPicker;
+    endingPicker = (out, totv, aa, quickstats) => {
+        const pv = computePV();
+        if (pv) {
+            out = pv.margin > 0 ? "win" : pv.margin < 0 ? "loss" : "tie";            // popular vote decides the winner for endings
+            quickstats = Array.isArray(quickstats) ? quickstats.slice() : [];
+            quickstats[1] = Math.round(pv.margin * 100) / 100; // "variable 1" = real popular vote margin
+        } else if (Array.isArray(quickstats) && typeof quickstats[1] === "number" && quickstats[1] !== 0) {
+            out = quickstats[1] > 0 ? "win" : "loss";          // fallback if results are not available
+        }
 
+        const html = baseEndingPicker(out, totv, aa, quickstats);
+
+        // slide groups named "extra..." only show when their own condition matches
+        try {
+            const T = campaignTrail_temp;
+            if (Array.isArray(T.endingSlides) && T.endingSlides.length > 1) {
+                const answers = T.player_answers || [];
+                const skip = new Set();
+                for (const entry of endingDefs) {
+                    let parsed = [];
+                    try { parsed = JSON.parse(entry.endingSlidesJson || "[]"); } catch (err) { parsed = []; }
+                    const groups = new Map();
+                    for (const s of parsed) {
+                        const k = s?.slideGroup || "main";
+                        if (!groups.has(k)) groups.set(k, []);
+                        groups.get(k).push(s);
+                    }
+                    for (const [k, list] of groups) {
+                        if (!String(k).startsWith("extra")) continue;
+                        const ok = list.some((s) => matchesPrimaryCondition(s, quickstats, out) && checkExtraConditions(s, answers));
+                        if (!ok) list.forEach((s) => skip.add((s.title || "") + "||" + (s.content || "")));
+                    }
+                }
+                T.endingSlides = T.endingSlides.filter((s, i) => i === 0 || !skip.has((s.title || "") + "||" + (s.content || "")));
+            }
+        } catch (err) { console.warn("extra-slide filter skipped", err); }
+        return html;
+    };
 })();
+
 
 $(`<style>
 
@@ -29790,4 +29828,3 @@ campaignTrail_temp.jet_data = [{
     }
 }
 ]
-
