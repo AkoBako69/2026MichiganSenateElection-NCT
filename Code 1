@@ -205,7 +205,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Michigan",
             "priority": 4,
             "description": "",
-            "color_hex": "#9966B5",
+            "color_hex": "#82b566",
             "secondary_color_hex": null,
             "is_active": 0,
             "image_url": "",
@@ -228,7 +228,7 @@ campaignTrail_temp.candidate_json = [
             "state": "Michigan",
             "priority": 1,
             "description": "",
-            "color_hex": "#9966B5",
+            "color_hex": "#82b566",
             "secondary_color_hex": null,
             "is_active": 0,
             "image_url": "",
@@ -301,7 +301,7 @@ campaignTrail_temp.opponents_weighted_json = [
     }
 ];
  
-HistHexcolour = ["#6d6ddf", "#cc6161", "#D4B749", "#9966B5"];
+HistHexcolour = ["#6d6ddf", "#cc6161", "#D4B749", "#82b566"];
 HistName = ["Abdul El-Sayed", "Mike Rogers", "Lydia Christensen", "Tim Long/Others"];
 HistEV = [14, 69, 0, 0];
 HistPV = ["2,521,908", "2,180,444", "49,699", "46,352"];
@@ -385,7 +385,12 @@ function applyTheme(theme) {
     style.textContent = `
       #game_window {
         background-color: #00205b;
-        background-image: linear-gradient(to bottom, #052560, #00205b);
+        background-image: linear-gradient(to bottom, rgba(5, 37, 96, .6), rgba(0, 32, 91, .55)), url("https://file.garden/aNtjn2887DiA_8HP/image%20(2).jpg");
+        background-position: center bottom;
+        background-size: cover;
+      }
+      #game_window:has(#results_container, #overall_details_container, #main_content_area_reading) {
+        background-image: linear-gradient(to bottom, rgba(5, 37, 96, .82), rgba(0, 32, 91, .82)), url("https://file.garden/aNtjn2887DiA_8HP/image%20(2).jpg");
       }
       .game_header {
         background-color: #00287E;
@@ -401,8 +406,8 @@ function applyTheme(theme) {
         border-color: #e5ebf4;
       }
       .inner_window_w_desc {
-        background-color: #00287E !important;
-        background-image: linear-gradient(to bottom, #052d83, #00287E);
+        background-color: transparent !important;
+        background-image: linear-gradient(to bottom, rgba(5, 45, 131, .7), rgba(0, 40, 126, .7));
         color: #ffffff;
       }
       .inner_window_front, .person_description_window, .election_description_window, .description_window_small {
@@ -415,8 +420,8 @@ function applyTheme(theme) {
         background-image: linear-gradient(to bottom, #894a42, #83443c);
       }
       #menu_container, #overall_result_container, #state_result_container {
-        background-color: #123b83 !important;
-        background-image: linear-gradient(to bottom, #153e86, #103980) !important;
+        background-color: #3B6299 !important;
+        background-image: linear-gradient(to bottom, #3B6299, #305991) !important;
       }
       #state_info, #overall_result, #state_result {
         background-color: #f7f9fc;
@@ -486,6 +491,7 @@ function applyTheme(theme) {
         max-width: 100%;
         max-height: none !important;
         margin: 0 !important;
+        background-color: #00205b;
         object-fit: contain;
       }
       #game_window:has(.inner_window_question) #candidate_pic { order: 1; }
@@ -524,7 +530,7 @@ function applyTheme(theme) {
         margin: .5em 0;
       }
       .overlay_window { height: auto; }
-      #results_container { color: #ffffff; }
+      #results_container, #overall_details_container, #main_content_area_reading { color: #ffffff; }
       #final_results_description { scrollbar-color: #aebfda #00205b; }
       #results_container > .person_image { border-color: #b9c8de; }
       #wittyquote { color: #ffffff; }
@@ -537,7 +543,7 @@ function applyTheme(theme) {
       .footer hr { display: none; }
       #site_credits p, #site_credits a { color: #ffffff; }
       .person_description_window a, .election_description_window a,
-      .description_window_small a, #final_results_description a { color: #e1edff; }
+      .description_window_small a, #final_results_description a, #overall_details_container a { color: #e1edff; }
       #state_info a, #overall_result a, #state_result a { color: #00287E; }
     `;
     document.head.appendChild(style);
