@@ -9801,7 +9801,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15980,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005604
+            "global_multiplier": 0.008821
         }
     },
     {
@@ -9811,7 +9811,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15983,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.001476
+            "global_multiplier": 0.004693
         }
     },
     {
@@ -9821,7 +9821,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15993,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005144
+            "global_multiplier": 0.008361
         }
     },
     {
@@ -9831,7 +9831,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15996,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.001544
+            "global_multiplier": 0.004761
         }
     },
     {
@@ -9841,7 +9841,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15998,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.001016
+            "global_multiplier": 0.004233
         }
     },
     {
@@ -9851,7 +9851,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16002,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000008
+            "global_multiplier": 0.003225
         }
     },
     {
@@ -9861,7 +9861,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16006,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005012
+            "global_multiplier": 0.008229
         }
     },
     {
@@ -9871,7 +9871,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16008,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00242
+            "global_multiplier": 0.005637
         }
     },
     {
@@ -9881,7 +9881,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16012,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.002764
+            "global_multiplier": 0.000453
         }
     },
     {
@@ -9891,7 +9891,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16016,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005348
+            "global_multiplier": 0.008565
         }
     },
     {
@@ -9901,7 +9901,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16018,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.002956
+            "global_multiplier": 0.000261
         }
     },
     {
@@ -9911,7 +9911,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16020,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002012
+            "global_multiplier": 0.005229
         }
     },
     {
@@ -9921,7 +9921,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16023,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.006892
+            "global_multiplier": 0.010109
         }
     },
     {
@@ -9931,7 +9931,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16025,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003628
+            "global_multiplier": 0.006845
         }
     },
     {
@@ -9941,7 +9941,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16027,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002044
+            "global_multiplier": 0.005261
         }
     },
     {
@@ -9951,7 +9951,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16029,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.005156
+            "global_multiplier": -0.001939
         }
     },
     {
@@ -9961,7 +9961,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16032,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003184
+            "global_multiplier": 0.006401
         }
     },
     {
@@ -9971,7 +9971,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16034,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002176
+            "global_multiplier": 0.005393
         }
     },
     {
@@ -9981,7 +9981,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16036,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.004016
+            "global_multiplier": -0.000799
         }
     },
     {
@@ -9991,7 +9991,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16038,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.004528
+            "global_multiplier": 0.007745
         }
     },
     {
@@ -10001,7 +10001,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16041,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005268
+            "global_multiplier": 0.008485
         }
     },
     {
@@ -10011,7 +10011,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16043,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003876
+            "global_multiplier": 0.007093
         }
     },
     {
@@ -10021,7 +10021,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16045,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.005724
+            "global_multiplier": -0.002507
         }
     },
     {
@@ -10031,7 +10031,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16047,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005556
+            "global_multiplier": 0.008773
         }
     },
     {
@@ -10041,7 +10041,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16050,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.006096
+            "global_multiplier": 0.009313
         }
     },
     {
@@ -10051,7 +10051,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16052,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003504
+            "global_multiplier": 0.006721
         }
     },
     {
@@ -10061,7 +10061,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16055,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.003708
+            "global_multiplier": -0.000491
         }
     },
     {
@@ -10071,7 +10071,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16059,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005952
+            "global_multiplier": 0.009169
         }
     },
     {
@@ -10081,7 +10081,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16061,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.001824
+            "global_multiplier": 0.005041
         }
     },
     {
@@ -10091,7 +10091,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16063,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.004032
+            "global_multiplier": -0.000815
         }
     },
     {
@@ -10101,7 +10101,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16065,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003888
+            "global_multiplier": 0.007105
         }
     },
     {
@@ -10111,7 +10111,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16068,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005124
+            "global_multiplier": 0.008341
         }
     },
     {
@@ -10121,7 +10121,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16070,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002052
+            "global_multiplier": 0.005269
         }
     },
     {
@@ -10131,7 +10131,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16072,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000228
+            "global_multiplier": 0.003445
         }
     },
     {
@@ -10141,7 +10141,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16074,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002724
+            "global_multiplier": 0.005941
         }
     },
     {
@@ -10151,7 +10151,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16077,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005928
+            "global_multiplier": 0.009145
         }
     },
     {
@@ -10161,7 +10161,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16079,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.003336
+            "global_multiplier": -0.000119
         }
     },
     {
@@ -10171,7 +10171,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16083,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00522
+            "global_multiplier": 0.008437
         }
     },
     {
@@ -10181,7 +10181,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16158,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00666
+            "global_multiplier": 0.009877
         }
     },
     {
@@ -10191,7 +10191,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16160,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.00462
+            "global_multiplier": -0.001403
         }
     },
     {
@@ -10201,7 +10201,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16161,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00426
+            "global_multiplier": 0.007477
         }
     },
     {
@@ -10211,7 +10211,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16086,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.007056
+            "global_multiplier": 0.010273
         }
     },
     {
@@ -10221,7 +10221,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16088,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.006336
+            "global_multiplier": -0.003119
         }
     },
     {
@@ -10231,7 +10231,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16090,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005568
+            "global_multiplier": 0.008785
         }
     },
     {
@@ -10241,7 +10241,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16092,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.001344
+            "global_multiplier": 0.001873
         }
     },
     {
@@ -10251,7 +10251,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16095,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.006012
+            "global_multiplier": 0.009229
         }
     },
     {
@@ -10261,7 +10261,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16097,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.004476
+            "global_multiplier": 0.007693
         }
     },
     {
@@ -10271,7 +10271,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16099,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.004164
+            "global_multiplier": -0.000947
         }
     },
     {
@@ -10281,7 +10281,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16101,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.001788
+            "global_multiplier": 0.005005
         }
     },
     {
@@ -10291,7 +10291,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16104,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002544
+            "global_multiplier": 0.005761
         }
     },
     {
@@ -10301,7 +10301,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16106,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003408
+            "global_multiplier": 0.006625
         }
     },
     {
@@ -10311,7 +10311,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16110,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003408
+            "global_multiplier": 0.006625
         }
     },
     {
@@ -10321,7 +10321,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16113,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.010464
+            "global_multiplier": 0.013681
         }
     },
     {
@@ -10341,7 +10341,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16117,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.006144
+            "global_multiplier": -0.002927
         }
     },
     {
@@ -10351,7 +10351,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16119,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.000624
+            "global_multiplier": 0.002593
         }
     },
     {
@@ -10361,7 +10361,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16122,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00654
+            "global_multiplier": 0.009757
         }
     },
     {
@@ -10371,7 +10371,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16124,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.003636
+            "global_multiplier": -0.000419
         }
     },
     {
@@ -10381,7 +10381,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16126,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.004428
+            "global_multiplier": 0.007645
         }
     },
     {
@@ -10391,7 +10391,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16131,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00414
+            "global_multiplier": 0.007357
         }
     },
     {
@@ -10401,7 +10401,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16133,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.004332
+            "global_multiplier": 0.007549
         }
     },
     {
@@ -10411,7 +10411,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16137,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002028
+            "global_multiplier": 0.005245
         }
     },
     {
@@ -10421,7 +10421,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16140,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.007236
+            "global_multiplier": 0.010453
         }
     },
     {
@@ -10431,7 +10431,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16142,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.00438
+            "global_multiplier": -0.001163
         }
     },
     {
@@ -10441,7 +10441,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16144,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005508
+            "global_multiplier": 0.008725
         }
     },
     {
@@ -10451,7 +10451,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16146,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.001548
+            "global_multiplier": 0.001669
         }
     },
     {
@@ -10461,7 +10461,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16149,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005652
+            "global_multiplier": 0.008869
         }
     },
     {
@@ -10471,7 +10471,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16151,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00738
+            "global_multiplier": 0.010597
         }
     },
     {
@@ -10481,7 +10481,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16153,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.005628
+            "global_multiplier": -0.002411
         }
     },
     {
@@ -10491,7 +10491,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16155,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.000972
+            "global_multiplier": 0.002245
         }
     },
     {
@@ -10501,7 +10501,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16190,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002592
+            "global_multiplier": 0.005809
         }
     },
     {
@@ -10511,7 +10511,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16192,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003168
+            "global_multiplier": 0.006385
         }
     },
     {
@@ -10521,7 +10521,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16194,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.002544
+            "global_multiplier": 0.000673
         }
     },
     {
@@ -10531,7 +10531,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16196,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00288
+            "global_multiplier": 0.006097
         }
     },
     {
@@ -10541,7 +10541,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16167,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00456
+            "global_multiplier": 0.007777
         }
     },
     {
@@ -10551,7 +10551,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16165,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00528
+            "global_multiplier": 0.008497
         }
     },
     {
@@ -10571,7 +10571,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16171,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.002832
+            "global_multiplier": 0.000385
         }
     },
     {
@@ -10581,7 +10581,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16174,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.005688
+            "global_multiplier": 0.008905
         }
     },
     {
@@ -10591,7 +10591,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16176,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.001176
+            "global_multiplier": 0.002041
         }
     },
     {
@@ -10601,7 +10601,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16181,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.006348
+            "global_multiplier": 0.009565
         }
     },
     {
@@ -10611,7 +10611,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16183,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003996
+            "global_multiplier": 0.007213
         }
     },
     {
@@ -10621,7 +10621,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16185,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.004716
+            "global_multiplier": 0.007933
         }
     },
     {
@@ -10631,7 +10631,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16187,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.005748
+            "global_multiplier": -0.002531
         }
     },
     {
@@ -10641,7 +10641,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16199,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.00468
+            "global_multiplier": 0.007897
         }
     },
     {
@@ -10651,7 +10651,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16201,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.004296
+            "global_multiplier": -0.001079
         }
     },
     {
@@ -10661,7 +10661,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16203,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.006264
+            "global_multiplier": 0.009481
         }
     },
     {
@@ -10671,7 +10671,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16206,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000528
+            "global_multiplier": 0.003745
         }
     },
     {
@@ -10681,7 +10681,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16207,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002008
+            "global_multiplier": 0.005225
         }
     },
     {
@@ -10691,7 +10691,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16208,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002008
+            "global_multiplier": 0.005225
         }
     },
     {
@@ -10701,7 +10701,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16209,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002008
+            "global_multiplier": 0.005225
         }
     },
     {
@@ -10711,7 +10711,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16211,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.044332
+            "global_multiplier": 0.047549
         }
     },
     {
@@ -10721,7 +10721,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16213,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.042076
+            "global_multiplier": 0.045293
         }
     },
     {
@@ -10731,7 +10731,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16215,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.033532
+            "global_multiplier": 0.036749
         }
     },
     {
@@ -10741,7 +10741,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16217,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.043804
+            "global_multiplier": 0.047021
         }
     },
     {
@@ -10781,7 +10781,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16002,
             "candidate": 8000,
             "affected_candidate": 8001,
-            "global_multiplier": -0.00006
+            "global_multiplier": -6e-05
         }
     },
     {
@@ -10921,7 +10921,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16063,
             "candidate": 8000,
             "affected_candidate": 8001,
-            "global_multiplier": -0.000024
+            "global_multiplier": -2.4e-05
         }
     },
     {
@@ -11111,7 +11111,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16114,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003744
+            "global_multiplier": 0.006961
         }
     },
     {
@@ -11341,7 +11341,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15985,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.065107967
+            "global_multiplier": 0.068325
         }
     },
     {
@@ -11351,7 +11351,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 15989,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.122406605
+            "global_multiplier": 0.125623
         }
     },
     {
@@ -11361,7 +11361,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16010,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.000172
+            "global_multiplier": 0.003045
         }
     },
     {
@@ -11371,7 +11371,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16054,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000912
+            "global_multiplier": 0.004129
         }
     },
     {
@@ -11381,7 +11381,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16081,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000084
+            "global_multiplier": 0.003301
         }
     },
     {
@@ -11391,7 +11391,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16108,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.000576
+            "global_multiplier": 0.002641
         }
     },
     {
@@ -11401,7 +11401,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16128,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000972
+            "global_multiplier": 0.004189
         }
     },
     {
@@ -11411,7 +11411,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16135,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.000372
+            "global_multiplier": 0.002845
         }
     },
     {
@@ -11421,7 +11421,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16169,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000432
+            "global_multiplier": 0.003649
         }
     },
     {
@@ -11431,7 +11431,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16178,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.000744
+            "global_multiplier": 0.003961
         }
     },
     {
@@ -11811,7 +11811,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 108001,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.0032
+            "global_multiplier": 0.006417
         }
     },
     {
@@ -11831,7 +11831,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 108002,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.0012
+            "global_multiplier": 0.004417
         }
     },
     {
@@ -11851,7 +11851,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 108003,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": -0.0018
+            "global_multiplier": 0.001417
         }
     },
     {
@@ -11871,7 +11871,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 170021,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.003244
+            "global_multiplier": 0.006461
         }
     },
     {
@@ -11881,7 +11881,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 170022,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "global_multiplier": 0.002888
+            "global_multiplier": 0.006105
         }
     },
     {
@@ -30307,4 +30307,3 @@ campaignTrail_temp.jet_data = [{
     }
 }
 ]
-
