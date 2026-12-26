@@ -10781,7 +10781,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16002,
             "candidate": 8000,
             "affected_candidate": 8001,
-            "global_multiplier": -6e-05
+            "global_multiplier": -0.00006
         }
     },
     {
@@ -10921,7 +10921,7 @@ campaignTrail_temp.answer_score_global_json = [
             "answer": 16063,
             "candidate": 8000,
             "affected_candidate": 8001,
-            "global_multiplier": -2.4e-05
+            "global_multiplier": -0.000024
         }
     },
     {
@@ -14014,7 +14014,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 15498,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "state_multiplier": -0.101766266
+            "state_multiplier": 0.06
         }
     },
     {
@@ -14058,7 +14058,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 15610,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "state_multiplier": -0.080504808
+            "state_multiplier": 0.06
         }
     },
     {
@@ -14091,7 +14091,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 15794,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "state_multiplier": -0.03578722
+            "state_multiplier": 0.06
         }
     },
     {
@@ -14102,7 +14102,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 15810,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "state_multiplier": 0.007070167
+            "state_multiplier": 0.06
         }
     },
     {
@@ -14124,7 +14124,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 15954,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "state_multiplier": -0.012816894
+            "state_multiplier": 0.06
         }
     },
     {
@@ -14135,7 +14135,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state": 15962,
             "candidate": 8000,
             "affected_candidate": 8000,
-            "state_multiplier": -0.027007458
+            "state_multiplier": 0.06
         }
     },
     {
@@ -27051,7 +27051,7 @@ const endingDefs = [
         "endingText": "<p>Tonight, Michigan made history. After a hard-fought campaign, you've defeated Big Rogers to become the next United States senator from Michigan!</p><p>You traveled across the state, making the case that healthcare is a human right, that working families deserve an economy that works for them, and that government should answer to ordinary people, not some corporate investments, and... it paid off!</p><p>Your victory represents a remarkable breakthrough for Michigan progressives and a major upset in a race that many political observers had considered too close to call. Really, he had you down 3% and now you've overcome him! But, to be honest, this was definitely quite the year for Democrats. It's good you surfed the blue wave and achieved greatness.</p><p>As the celebrations for you continue in Detroit, one thing is clear: Michigan has sent a new voice to Washington. Let's go, Sayed!!!</p>",
         "endingImage": "https://npr.brightspotcdn.com/dims4/default/4ba406a/2147483647/strip/true/crop/4006x2441%2B0%2B0/resize/880x536%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4006x2441+0+0%2Fresize%2F4006x2441%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd6%2F54%2F11f2e0ef47f8b35d8664ee5fd6af%2Fgettyimages-2302991445.jpg",
         "endingHideImage": false,
-        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"ABDUL EL-SAYED WINS 2026 MICHIGAN SENATE ELECTION!!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Tonight, Michigan made history. After a hard-fought campaign, you've defeated Big Rogers to become the next United States senator from Michigan!</p><p>You traveled across the state, making the case that healthcare is a human right, that working families deserve an economy that works for them, and that government should answer to ordinary people, not some corporate investments, and... it paid off!</p><p>Your victory represents a remarkable breakthrough for Michigan progressives and a major upset in a race that many political observers had considered too close to call. Really, he had you down 3% and now you've overcome him! But, to be honest, this was definitely quite the year for Democrats. It's good you surfed the blue wave and achieved greatness.</p><p>As the celebrations for you continue in Detroit, one thing is clear: Michigan has sent a new voice to Washington. Let's go, Sayed!!!</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/4ba406a/2147483647/strip/true/crop/4006x2441%2B0%2B0/resize/880x536%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4006x2441+0+0%2Fresize%2F4006x2441%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd6%2F54%2F11f2e0ef47f8b35d8664ee5fd6af%2Fgettyimages-2302991445.jpg\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15985\",\n    \"answerConditionAnswers\": \"15985, 15989\",\n    \"audio\": {\n      \"title\": \"Beautiful Day \",\n      \"artist\": \"U2\",\n      \"cover\": \"https://www.irishtimes.com/resizer/v2/RXHNQCJGOQHE6RLEK5Q25377YA.jpg?auth=ed03139fae9aaa5bdb0c2f7edce277dc9ce8ee3f1f77bfc4ba7ccf8791ad3ef8&height=1600&smart=true&width=1600\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093043107-8dc2c3c8-d81d-44e0-b918-5d14896af741.mp3\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"\\\"You can just go on and call me Senator.\\\"\",\n    \"subtitle\": \"\\\"Gimme three months and his golf buddies in Florida wouldn’t even vote for him. \\\"\",\n    \"content\": \"<p>\\\"JD, Habibi! There is this delicious irony in the fact that you're constitutionally obligated to swear me in January. So you know what that means? Wolverine one, Buckeye zero. Donald, look, I know you struggled with my name. So after JD swears me in January, you could just go on and call me Senator.\\\"</p><p>\\\"To the Super PACs and special interests who tried to beat us, we are coming for your system of politics. To APAC who spent $42 million against us, thank you for giving me the opportunity to beat you twice. And I want to say something here. See, they try to call you hateful if you believe that Palestinian kids should get to grow up in the land of their forefathers, you will not be murdered by our tax dollars. If you believe in equal rights to peace, dignity and self-determination, that's not hate, it's love.\\\"</p><p>\\\"This work is bigger than one senator. It's about changing the face of our politics. So please do not send me to DC all by myself. All right, I need y'all to come with me. Winning a single US Senate seat was never the goal.\\\"</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/03db630/2147483647/strip/true/crop/2403x1602%2B0%2B0/resize/880x587%21/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F74%2Fe4%2F16a433b2401b92569b9db0209427%2Fap26308252089682.jpg\",\n    \"slideGroup\": \"secondary\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 1,\n    \"operator\": \">=\",\n    \"amount\": 7,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"WHAT DID HE SEE?!?!?!?!(SPECIAL ENDING)\",\n    \"subtitle\": \"\\\"I’ll smoke him by 7. Bet on it.\\\"\",\n    \"content\": \"<p>Akhi, are you some typa fortune-teller? \\\"I'll smoke him by 7\\\" you said, and yes you did! You made me a lotta cash on Kalshi, my guy... anyways, enjoy your Senate term!</p>\",\n    \"image\": \"https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2380%2Ch_1587%2Cf_webp/media/gmg/CHGIV6LUXNBEJELB2LM4MNFYF4.jpg?api_key=ksat_9a37fc89631abedf\",\n    \"slideGroup\": \"extra-3\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"ABDUL EL-SAYED WINS 2026 MICHIGAN SENATE ELECTION!!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Tonight, Michigan made history. After a hard-fought campaign, you've defeated Big Rogers to become the next United States senator from Michigan!</p><p>You traveled across the state, making the case that healthcare is a human right, that working families deserve an economy that works for them, and that government should answer to ordinary people, not some corporate investments, and... it paid off!</p><p>Your victory represents a remarkable breakthrough for Michigan progressives and a major upset in a race that many political observers had considered too close to call. Really, he had you down 3% and now you've overcome him! But, to be honest, this was definitely quite the year for Democrats. It's good you surfed the blue wave and achieved greatness.</p><p>As the celebrations for you continue in Detroit, one thing is clear: Michigan has sent a new voice to Washington. Let's go, Sayed!!!</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/4ba406a/2147483647/strip/true/crop/4006x2441%2B0%2B0/resize/880x536%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4006x2441+0+0%2Fresize%2F4006x2441%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd6%2F54%2F11f2e0ef47f8b35d8664ee5fd6af%2Fgettyimages-2302991445.jpg\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15985\",\n    \"answerConditionAnswers\": \"15985, 15989\",\n    \"audio\": {\n      \"title\": \"Beautiful Day \",\n      \"artist\": \"U2\",\n      \"cover\": \"https://www.irishtimes.com/resizer/v2/RXHNQCJGOQHE6RLEK5Q25377YA.jpg?auth=ed03139fae9aaa5bdb0c2f7edce277dc9ce8ee3f1f77bfc4ba7ccf8791ad3ef8&height=1600&smart=true&width=1600\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093043107-8dc2c3c8-d81d-44e0-b918-5d14896af741.mp3\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"\\\"You can just go on and call me Senator.\\\"\",\n    \"subtitle\": \"\\\"Gimme three months and his golf buddies in Florida wouldn’t even vote for him. \\\"\",\n    \"content\": \"<p>\\\"JD, Habibi! There is this delicious irony in the fact that you're constitutionally obligated to swear me in January. So you know what that means? Wolverine one, Buckeye zero. Donald, look, I know you struggled with my name. So after JD swears me in January, you could just go on and call me Senator.\\\"</p><p>\\\"To the Super PACs and special interests who tried to beat us, we are coming for your system of politics. To APAC who spent $42 million against us, thank you for giving me the opportunity to beat you twice. And I want to say something here. See, they try to call you hateful if you believe that Palestinian kids should get to grow up in the land of their forefathers, you will not be murdered by our tax dollars. If you believe in equal rights to peace, dignity and self-determination, that's not hate, it's love.\\\"</p><p>\\\"This work is bigger than one senator. It's about changing the face of our politics. So please do not send me to DC all by myself. All right, I need y'all to come with me. Winning a single US Senate seat was never the goal.\\\"</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/03db630/2147483647/strip/true/crop/2403x1602%2B0%2B0/resize/880x587%21/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F74%2Fe4%2F16a433b2401b92569b9db0209427%2Fap26308252089682.jpg\",\n    \"slideGroup\": \"secondary\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 1,\n    \"operator\": \">=\",\n    \"amount\": 7,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"WHAT DID HE SEE?!?!?!?!\",\n    \"subtitle\": \"\\\"I’ll smoke him by 7. Bet on it.\\\"\",\n    \"content\": \"<p>Akhi, are you some typa fortune-teller? \\\"I'll smoke him by 7\\\" you said, and yes you did! You made me a lotta cash on Kalshi, my guy... anyways, enjoy your Senate term!</p>\",\n    \"image\": \"https://media.discordapp.net/attachments/1054255630677966889/1581133232655564820/image.png?ex=6b2fccd2&is=6b2e7b52&hm=b7fb88415a6faf9534cd9dc56ae58a39aee25e1323a6c5a1f6b347380a27b097&format=webp&quality=lossless&width=416&height=512\",\n    \"slideGroup\": \"extra-3\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
         "audioTitle": "Beautiful Day ",
         "audioArtist": "U2",
         "audioCover": "https://www.irishtimes.com/resizer/v2/RXHNQCJGOQHE6RLEK5Q25377YA.jpg?auth=ed03139fae9aaa5bdb0c2f7edce277dc9ce8ee3f1f77bfc4ba7ccf8791ad3ef8&height=1600&smart=true&width=1600",
@@ -27126,7 +27126,7 @@ const endingDefs = [
         "endingText": "<p>Oof. Michigan stayed up late... and in the end the seat went the other way. Rogers flipped the seat Democrats have held for YEARS! Detroit probably held for you, as did the suburbs and the college towns, but it wasn't enough. The blue wave... was a failure for Michigan.</p><p>Some point to a close, hard-fought campaign that never stopped making its case. Others wonder if a different nominee would've changed this. Haley Stevens? Who knows?</p><p>I guess it wasn't for nothing. It brought thousands of new voters and pushed Medicare for All. You might just go back to public health work. 2 years, 6 years... something could come next! Look for your next fight. Don't give up hope!</p>",
         "endingImage": "https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2560%2Ch_1707%2Cf_webp/media/gmg/CPVWRNHJBNB6FNHRZBWA6OJE2Q.jpg?api_key=ksat_9a37fc89631abedf",
         "endingHideImage": false,
-        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"MIKE ROGERS WINS 2026 MICHIGAN SENATE ELECTION!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Oof. Michigan stayed up late... and in the end the seat went the other way. Rogers flipped the seat Democrats have held for YEARS! Detroit probably held for you, as did the suburbs and the college towns, but it wasn't enough. The blue wave... was a failure for Michigan.</p><p>Some point to a close, hard-fought campaign that never stopped making its case. Others wonder if a different nominee would've changed this. Haley Stevens? Who knows?</p><p>I guess it wasn't for nothing. It brought thousands of new voters and pushed Medicare for All. You might just go back to public health work. 2 years, 6 years... something could come next! Look for your next fight. Don't give up hope!</p>\",\n    \"image\": \"https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2560%2Ch_1707%2Cf_webp/media/gmg/CPVWRNHJBNB6FNHRZBWA6OJE2Q.jpg?api_key=ksat_9a37fc89631abedf\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15989\",\n    \"answerConditionAnswers\": \"15989, 15985\",\n    \"audio\": {\n      \"title\": \"Hurt\",\n      \"artist\": \"Johnny Cash\",\n      \"cover\": \"https://cdn.shopify.com/s/files/1/0473/2760/8990/files/Ny0yNzc3LmpwZWc.jpg?v=1774006284\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093025205-c1f4661b-3a6c-47b1-a3eb-d52556f90328.mp3\"\n    }\n  }\n]",
+        "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"MIKE ROGERS WINS 2026 MICHIGAN SENATE ELECTION!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Oof. Michigan stayed up late... and in the end the seat went the other way. Rogers flipped the seat Democrats have held for YEARS! Detroit probably held for you, as did the suburbs and the college towns, but it wasn't enough. The blue wave... was a failure for Michigan.</p><p>Some point to a close, hard-fought campaign that never stopped making its case. Others wonder if a different nominee would've changed this. Haley Stevens? Who knows?</p><p>I guess it wasn't for nothing. It brought thousands of new voters and pushed Medicare for All out more to the mainst. You might just go back to public health work. 2 years, 6 years... something could come next! Look for your next fight. Don't give up hope!</p>\",\n    \"image\": \"https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2560%2Ch_1707%2Cf_webp/media/gmg/CPVWRNHJBNB6FNHRZBWA6OJE2Q.jpg?api_key=ksat_9a37fc89631abedf\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15989\",\n    \"answerConditionAnswers\": \"15989, 15985\",\n    \"audio\": {\n      \"title\": \"Hurt\",\n      \"artist\": \"Johnny Cash\",\n      \"cover\": \"https://cdn.shopify.com/s/files/1/0473/2760/8990/files/Ny0yNzc3LmpwZWc.jpg?v=1774006284\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093025205-c1f4661b-3a6c-47b1-a3eb-d52556f90328.mp3\"\n    }\n  }\n]",
         "audioTitle": "Hurt",
         "audioArtist": "Johnny Cash",
         "audioCover": "https://cdn.shopify.com/s/files/1/0473/2760/8990/files/Ny0yNzc3LmpwZWc.jpg?v=1774006284",
@@ -27783,10 +27783,9 @@ cyoAdventure = function (a) {
 
 const buildMidtermScorecard = (marginPct) => {
     const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
-    
 
     const t = (marginPct + 1.0) / 8.1;
-    
+
     const houseSeats = clamp(Math.round(20 + 20 * t), -15, 65);
     const senateSeats = clamp(Math.round(3 + 4 * t), -3, 10);
     const govSeats = clamp(Math.round(3 + 1 * t), -2, 7);
@@ -27806,7 +27805,6 @@ const buildMidtermScorecard = (marginPct) => {
             "</ul>"
     };
 };
-
 
 const computePV = () => {
     try {
@@ -27869,7 +27867,7 @@ const computePV = () => {
             }
         } catch (err) { console.warn("extra-slide filter skipped", err); }
 
-	// append the fictional "rest of the country" midterm scorecard, if we have a real popular-vote margin to scale it from
+// append the fictional "rest of the country" midterm scorecard, if we have a real popular-vote margin to scale it from
         try {
             if (pv && Array.isArray(campaignTrail_temp.endingSlides)) {
                 campaignTrail_temp.endingSlides.push(buildMidtermScorecard(pv.margin));
@@ -28513,6 +28511,139 @@ function setupStevensWatch() {
   document.body.appendChild(btn);
 }
 setupStevensWatch();
+
+function getDebateStanding() {
+  const ans = new Set((campaignTrail_temp.player_answers || []).map(Number));
+
+  if (ans.has(15985) || ans.has(15989)) {
+    return {
+      overall: "N/A",
+      detail: "You lost the primary, you never even made it to the general election debate stage!",
+      d1: "Did not qualify",
+      d2: "Did not qualify",
+      d3: "Did not qualify"
+    };
+  }
+
+  let total = 0;
+  let debatesHeld = 0;
+
+  // Debate 1: FOX 2 Solo Town Hall (Q 16157)
+  let d1 = "Not held yet";
+  if (ans.has(16158)) { d1 = "A — Strong solo showcase"; total += 2; debatesHeld++; }
+  else if (ans.has(16161)) { d1 = "B+ — Viral empty-chair stunt"; total += 1; debatesHeld++; }
+  else if (ans.has(16160)) { d1 = "D — Skipped free airtime"; total -= 2; debatesHeld++; }
+
+  // Debate 2: Grand Rapids (Q 16112 & Q 16121)
+  let d2 = "Not held yet";
+  if (ans.has(16113) || ans.has(16114) || ans.has(16117) || ans.has(16119)) {
+    let s2 = 0;
+    if (ans.has(16113)) s2 += 2;
+    else if (ans.has(16114)) s2 += 1;
+    else if (ans.has(16119)) s2 -= 1;
+    else if (ans.has(16117)) s2 -= 2;
+
+    if (ans.has(16122)) s2 += 2;
+    else if (ans.has(16126)) s2 += 1;
+    else if (ans.has(16124)) s2 -= 1;
+    else if (ans.has(16128)) s2 -= 2;
+
+    total += s2;
+    debatesHeld++;
+    if (s2 >= 3) d2 = "A — Dominated on cost of living";
+    else if (s2 >= 1) d2 = "B — Solid exchanges";
+    else if (s2 >= -1) d2 = "C — Mixed night";
+    else d2 = "D — Put on the defensive!";
+  }
+
+  // Debate 3: Final Debate (Q 16164, Q 16173, Q 16180)
+  let d3 = "Not held yet";
+  if (ans.has(16165) || ans.has(16167) || ans.has(16169) || ans.has(16171)) {
+    let s3 = 0;
+    if (ans.has(16165)) s3 += 2;
+    else if (ans.has(16167)) s3 += 1;
+    else if (ans.has(16171)) s3 -= 2;
+
+    if (ans.has(16174)) s3 += 2;
+    else if (ans.has(16176)) s3 -= 2;
+
+    if (ans.has(16181)) s3 += 2;
+    else if (ans.has(16185) || ans.has(16183)) s3 += 1;
+    else if (ans.has(16187)) s3 -= 1;
+
+    total += s3;
+    debatesHeld++;
+    if (s3 >= 5) d3 = "A+ — Knockout closing performance";
+    else if (s3 >= 2) d3 = "B+ — Held strong under fire";
+    else if (s3 >= 0) d3 = "C — Survived the attacks...";
+    else d3 = "D — Hurt by clearance & primary fights...";
+  }
+
+  if (debatesHeld === 0) {
+    return {
+      overall: "Pending",
+      detail: "No debates have taken place yet. Prep your talking points before FOX 2!",
+      d1, d2, d3
+    };
+  }
+
+  let overall = "Mixed";
+  let detail = "Pundits see the debate series as roughly even so far, with both sides landing fierce hits.";
+  if (total >= 7) {
+    overall = "Commanding Lead";
+    detail = "Observers agree you've clearly won the debate cycle, putting Mike Rogers on the back foot across Michigan...";
+  } else if (total >= 3) {
+    overall = "Ahead";
+    detail = "You've had the upper hand on stage, scoring key points on affordability and healthcare, somewhat of a Dean Withers.";
+  } else if (total <= -3) {
+    overall = "Struggling";
+    detail = "Rough debate nights have given Rogers plenty of soundbites for his closing ad blitz...oof.";
+  }
+
+  return { overall, detail, d1, d2, d3 };
+}
+
+function setupDebateWatch() {
+  if (document.getElementById("debate_watch_btn")) return;
+  const btn = document.createElement("button");
+  btn.id = "debate_watch_btn";
+  btn.textContent = "Debate Review";
+  Object.assign(btn.style, {
+    position: "fixed", bottom: "16px", right: "136px", zIndex: "9999",
+    padding: "8px 14px", background: "#00287E", color: "#fff",
+    border: "1px solid #86473F", borderRadius: "6px", cursor: "pointer",
+    fontFamily: "sans-serif", fontSize: "13px"
+  });
+  btn.addEventListener("click", () => {
+    const existingStevens = document.getElementById("stevens_watch_modal");
+    if (existingStevens) existingStevens.remove();
+
+    const st = getDebateStanding();
+    let modal = document.getElementById("debate_watch_modal");
+    if (modal) modal.remove();
+    modal = document.createElement("div");
+    modal.id = "debate_watch_modal";
+    Object.assign(modal.style, {
+      position: "fixed", top: "50%", left: "50%", transform: "translate(-50%,-50%)",
+      background: "#00205b", color: "#fff", border: "2px solid #86473F", borderRadius: "8px",
+      padding: "16px", width: "310px", zIndex: "10000", fontFamily: "sans-serif"
+    });
+    modal.innerHTML =
+      '<h3 style="margin:0 0 8px;">2026 Senate Debates</h3>' +
+      '<p style="margin:0 0 6px;"><b>Overall standing: </b>' + st.overall + '</p>' +
+      '<p style="font-size:12px;line-height:1.4;margin:0 0 8px;">' + st.detail + '</p>' +
+      '<ul style="font-size:12px;line-height:1.5;padding-left:18px;margin:0 0 10px;">' +
+        '<li><b>FOX 2:</b> ' + st.d1 + '</li>' +
+        '<li><b>Grand Rapids:</b> ' + st.d2 + '</li>' +
+        '<li><b>Final Debate:</b> ' + st.d3 + '</li>' +
+      '</ul>' +
+      '<button id="debate_watch_close" style="padding:4px 10px;cursor:pointer;">Close</button>';
+    document.body.appendChild(modal);
+    document.getElementById("debate_watch_close").addEventListener("click", () => modal.remove());
+  });
+  document.body.appendChild(btn);
+}
+setupDebateWatch();
 
 
 (function () {
@@ -30177,7 +30308,7 @@ campaignTrail_temp.jet_data = [{
             "endingSubtitle": "DETROIT, MICHIGAN -- NOVEMBER 3, 2026",
             "endingImage": "https://npr.brightspotcdn.com/dims4/default/4ba406a/2147483647/strip/true/crop/4006x2441%2B0%2B0/resize/880x536%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4006x2441+0+0%2Fresize%2F4006x2441%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd6%2F54%2F11f2e0ef47f8b35d8664ee5fd6af%2Fgettyimages-2302991445.jpg",
             "endingText": "<p>Tonight, Michigan made history. After a hard-fought campaign, you've defeated Big Rogers to become the next United States senator from Michigan!</p><p>You traveled across the state, making the case that healthcare is a human right, that working families deserve an economy that works for them, and that government should answer to ordinary people, not some corporate investments, and... it paid off!</p><p>Your victory represents a remarkable breakthrough for Michigan progressives and a major upset in a race that many political observers had considered too close to call. Really, he had you down 3% and now you've overcome him! But, to be honest, this was definitely quite the year for Democrats. It's good you surfed the blue wave and achieved greatness.</p><p>As the celebrations for you continue in Detroit, one thing is clear: Michigan has sent a new voice to Washington. Let's go, Sayed!!!</p>",
-            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"ABDUL EL-SAYED WINS 2026 MICHIGAN SENATE ELECTION!!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Tonight, Michigan made history. After a hard-fought campaign, you've defeated Big Rogers to become the next United States senator from Michigan!</p><p>You traveled across the state, making the case that healthcare is a human right, that working families deserve an economy that works for them, and that government should answer to ordinary people, not some corporate investments, and... it paid off!</p><p>Your victory represents a remarkable breakthrough for Michigan progressives and a major upset in a race that many political observers had considered too close to call. Really, he had you down 3% and now you've overcome him! But, to be honest, this was definitely quite the year for Democrats. It's good you surfed the blue wave and achieved greatness.</p><p>As the celebrations for you continue in Detroit, one thing is clear: Michigan has sent a new voice to Washington. Let's go, Sayed!!!</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/4ba406a/2147483647/strip/true/crop/4006x2441%2B0%2B0/resize/880x536%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4006x2441+0+0%2Fresize%2F4006x2441%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd6%2F54%2F11f2e0ef47f8b35d8664ee5fd6af%2Fgettyimages-2302991445.jpg\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15985\",\n    \"answerConditionAnswers\": \"15985, 15989\",\n    \"audio\": {\n      \"title\": \"Beautiful Day \",\n      \"artist\": \"U2\",\n      \"cover\": \"https://www.irishtimes.com/resizer/v2/RXHNQCJGOQHE6RLEK5Q25377YA.jpg?auth=ed03139fae9aaa5bdb0c2f7edce277dc9ce8ee3f1f77bfc4ba7ccf8791ad3ef8&height=1600&smart=true&width=1600\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093043107-8dc2c3c8-d81d-44e0-b918-5d14896af741.mp3\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"\\\"You can just go on and call me Senator.\\\"\",\n    \"subtitle\": \"\\\"Gimme three months and his golf buddies in Florida wouldn’t even vote for him. \\\"\",\n    \"content\": \"<p>\\\"JD, Habibi! There is this delicious irony in the fact that you're constitutionally obligated to swear me in January. So you know what that means? Wolverine one, Buckeye zero. Donald, look, I know you struggled with my name. So after JD swears me in January, you could just go on and call me Senator.\\\"</p><p>\\\"To the Super PACs and special interests who tried to beat us, we are coming for your system of politics. To APAC who spent $42 million against us, thank you for giving me the opportunity to beat you twice. And I want to say something here. See, they try to call you hateful if you believe that Palestinian kids should get to grow up in the land of their forefathers, you will not be murdered by our tax dollars. If you believe in equal rights to peace, dignity and self-determination, that's not hate, it's love.\\\"</p><p>\\\"This work is bigger than one senator. It's about changing the face of our politics. So please do not send me to DC all by myself. All right, I need y'all to come with me. Winning a single US Senate seat was never the goal.\\\"</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/03db630/2147483647/strip/true/crop/2403x1602%2B0%2B0/resize/880x587%21/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F74%2Fe4%2F16a433b2401b92569b9db0209427%2Fap26308252089682.jpg\",\n    \"slideGroup\": \"secondary\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 1,\n    \"operator\": \">=\",\n    \"amount\": 7,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"WHAT DID HE SEE?!?!?!?!(SPECIAL ENDING)\",\n    \"subtitle\": \"\\\"I’ll smoke him by 7. Bet on it.\\\"\",\n    \"content\": \"<p>Akhi, are you some typa fortune-teller? \\\"I'll smoke him by 7\\\" you said, and yes you did! You made me a lotta cash on Kalshi, my guy... anyways, enjoy your Senate term!</p>\",\n    \"image\": \"https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2380%2Ch_1587%2Cf_webp/media/gmg/CHGIV6LUXNBEJELB2LM4MNFYF4.jpg?api_key=ksat_9a37fc89631abedf\",\n    \"slideGroup\": \"extra-3\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
+            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"ABDUL EL-SAYED WINS 2026 MICHIGAN SENATE ELECTION!!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Tonight, Michigan made history. After a hard-fought campaign, you've defeated Big Rogers to become the next United States senator from Michigan!</p><p>You traveled across the state, making the case that healthcare is a human right, that working families deserve an economy that works for them, and that government should answer to ordinary people, not some corporate investments, and... it paid off!</p><p>Your victory represents a remarkable breakthrough for Michigan progressives and a major upset in a race that many political observers had considered too close to call. Really, he had you down 3% and now you've overcome him! But, to be honest, this was definitely quite the year for Democrats. It's good you surfed the blue wave and achieved greatness.</p><p>As the celebrations for you continue in Detroit, one thing is clear: Michigan has sent a new voice to Washington. Let's go, Sayed!!!</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/4ba406a/2147483647/strip/true/crop/4006x2441%2B0%2B0/resize/880x536%21/quality/90/?url=https%3A%2F%2Fnpr.brightspotcdn.com%2Fdims3%2Fdefault%2Fstrip%2Ffalse%2Fcrop%2F4006x2441+0+0%2Fresize%2F4006x2441%21%2Fquality%2F85%2Fformat%2Fwebp%2F%3Furl%3Dhttp%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2Fd6%2F54%2F11f2e0ef47f8b35d8664ee5fd6af%2Fgettyimages-2302991445.jpg\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15985\",\n    \"answerConditionAnswers\": \"15985, 15989\",\n    \"audio\": {\n      \"title\": \"Beautiful Day \",\n      \"artist\": \"U2\",\n      \"cover\": \"https://www.irishtimes.com/resizer/v2/RXHNQCJGOQHE6RLEK5Q25377YA.jpg?auth=ed03139fae9aaa5bdb0c2f7edce277dc9ce8ee3f1f77bfc4ba7ccf8791ad3ef8&height=1600&smart=true&width=1600\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093043107-8dc2c3c8-d81d-44e0-b918-5d14896af741.mp3\"\n    }\n  },\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"win\",\n    \"title\": \"\\\"You can just go on and call me Senator.\\\"\",\n    \"subtitle\": \"\\\"Gimme three months and his golf buddies in Florida wouldn’t even vote for him. \\\"\",\n    \"content\": \"<p>\\\"JD, Habibi! There is this delicious irony in the fact that you're constitutionally obligated to swear me in January. So you know what that means? Wolverine one, Buckeye zero. Donald, look, I know you struggled with my name. So after JD swears me in January, you could just go on and call me Senator.\\\"</p><p>\\\"To the Super PACs and special interests who tried to beat us, we are coming for your system of politics. To APAC who spent $42 million against us, thank you for giving me the opportunity to beat you twice. And I want to say something here. See, they try to call you hateful if you believe that Palestinian kids should get to grow up in the land of their forefathers, you will not be murdered by our tax dollars. If you believe in equal rights to peace, dignity and self-determination, that's not hate, it's love.\\\"</p><p>\\\"This work is bigger than one senator. It's about changing the face of our politics. So please do not send me to DC all by myself. All right, I need y'all to come with me. Winning a single US Senate seat was never the goal.\\\"</p>\",\n    \"image\": \"https://npr.brightspotcdn.com/dims4/default/03db630/2147483647/strip/true/crop/2403x1602%2B0%2B0/resize/880x587%21/quality/90/?url=https%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F74%2Fe4%2F16a433b2401b92569b9db0209427%2Fap26308252089682.jpg\",\n    \"slideGroup\": \"secondary\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  },\n  {\n    \"variable\": 1,\n    \"operator\": \">=\",\n    \"amount\": 7,\n    \"outcomeCondition\": \"ignore\",\n    \"title\": \"WHAT DID HE SEE?!?!?!?!\",\n    \"subtitle\": \"\\\"I’ll smoke him by 7. Bet on it.\\\"\",\n    \"content\": \"<p>Akhi, are you some typa fortune-teller? \\\"I'll smoke him by 7\\\" you said, and yes you did! You made me a lotta cash on Kalshi, my guy... anyways, enjoy your Senate term!</p>\",\n    \"image\": \"https://media.discordapp.net/attachments/1054255630677966889/1581133232655564820/image.png?ex=6b2fccd2&is=6b2e7b52&hm=b7fb88415a6faf9534cd9dc56ae58a39aee25e1323a6c5a1f6b347380a27b097&format=webp&quality=lossless&width=416&height=512\",\n    \"slideGroup\": \"extra-3\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"ignore\",\n    \"answerConditionAnswer\": \"\",\n    \"answerConditionAnswers\": \"\"\n  }\n]",
             "audioTitle": "Beautiful Day ",
             "audioArtist": "U2",
             "audioCover": "https://www.irishtimes.com/resizer/v2/RXHNQCJGOQHE6RLEK5Q25377YA.jpg?auth=ed03139fae9aaa5bdb0c2f7edce277dc9ce8ee3f1f77bfc4ba7ccf8791ad3ef8&height=1600&smart=true&width=1600",
@@ -30255,7 +30386,7 @@ campaignTrail_temp.jet_data = [{
             "endingSubtitle": "DETROIT, MICHIGAN -- NOVEMBER 3, 2026",
             "endingImage": "https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2560%2Ch_1707%2Cf_webp/media/gmg/CPVWRNHJBNB6FNHRZBWA6OJE2Q.jpg?api_key=ksat_9a37fc89631abedf",
             "endingText": "<p>Oof. Michigan stayed up late... and in the end the seat went the other way. Rogers flipped the seat Democrats have held for YEARS! Detroit probably held for you, as did the suburbs and the college towns, but it wasn't enough. The blue wave... was a failure for Michigan.</p><p>Some point to a close, hard-fought campaign that never stopped making its case. Others wonder if a different nominee would've changed this. Haley Stevens? Who knows?</p><p>I guess it wasn't for nothing. It brought thousands of new voters and pushed Medicare for All. You might just go back to public health work. 2 years, 6 years... something could come next! Look for your next fight. Don't give up hope!</p>",
-            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"MIKE ROGERS WINS 2026 MICHIGAN SENATE ELECTION!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Oof. Michigan stayed up late... and in the end the seat went the other way. Rogers flipped the seat Democrats have held for YEARS! Detroit probably held for you, as did the suburbs and the college towns, but it wasn't enough. The blue wave... was a failure for Michigan.</p><p>Some point to a close, hard-fought campaign that never stopped making its case. Others wonder if a different nominee would've changed this. Haley Stevens? Who knows?</p><p>I guess it wasn't for nothing. It brought thousands of new voters and pushed Medicare for All. You might just go back to public health work. 2 years, 6 years... something could come next! Look for your next fight. Don't give up hope!</p>\",\n    \"image\": \"https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2560%2Ch_1707%2Cf_webp/media/gmg/CPVWRNHJBNB6FNHRZBWA6OJE2Q.jpg?api_key=ksat_9a37fc89631abedf\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15989\",\n    \"answerConditionAnswers\": \"15989, 15985\",\n    \"audio\": {\n      \"title\": \"Hurt\",\n      \"artist\": \"Johnny Cash\",\n      \"cover\": \"https://cdn.shopify.com/s/files/1/0473/2760/8990/files/Ny0yNzc3LmpwZWc.jpg?v=1774006284\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093025205-c1f4661b-3a6c-47b1-a3eb-d52556f90328.mp3\"\n    }\n  }\n]",
+            "endingSlidesJson": "[\n  {\n    \"variable\": 0,\n    \"operator\": \">\",\n    \"amount\": 0,\n    \"outcomeCondition\": \"loss\",\n    \"title\": \"MIKE ROGERS WINS 2026 MICHIGAN SENATE ELECTION!\",\n    \"subtitle\": \"DETROIT, MICHIGAN -- NOVEMBER 3, 2026\",\n    \"content\": \"<p>Oof. Michigan stayed up late... and in the end the seat went the other way. Rogers flipped the seat Democrats have held for YEARS! Detroit probably held for you, as did the suburbs and the college towns, but it wasn't enough. The blue wave... was a failure for Michigan.</p><p>Some point to a close, hard-fought campaign that never stopped making its case. Others wonder if a different nominee would've changed this. Haley Stevens? Who knows?</p><p>I guess it wasn't for nothing. It brought thousands of new voters and pushed Medicare for All out more to the mainst. You might just go back to public health work. 2 years, 6 years... something could come next! Look for your next fight. Don't give up hope!</p>\",\n    \"image\": \"https://bc.gmg.io/image/upload/q_auto%2Cc_lfill%2Cw_2560%2Ch_1707%2Cf_webp/media/gmg/CPVWRNHJBNB6FNHRZBWA6OJE2Q.jpg?api_key=ksat_9a37fc89631abedf\",\n    \"slideGroup\": \"main\",\n    \"variableConditions\": [],\n    \"variableConditionOperator\": \"AND\",\n    \"answerConditionType\": \"not_has\",\n    \"answerConditionAnswer\": \"15989\",\n    \"answerConditionAnswers\": \"15989, 15985\",\n    \"audio\": {\n      \"title\": \"Hurt\",\n      \"artist\": \"Johnny Cash\",\n      \"cover\": \"https://cdn.shopify.com/s/files/1/0473/2760/8990/files/Ny0yNzc3LmpwZWc.jpg?v=1774006284\",\n      \"url\": \"https://www.image2url.com/r2/default/audio/1797093025205-c1f4661b-3a6c-47b1-a3eb-d52556f90328.mp3\"\n    }\n  }\n]",
             "audioTitle": "Hurt",
             "audioArtist": "Johnny Cash",
             "audioCover": "https://cdn.shopify.com/s/files/1/0473/2760/8990/files/Ny0yNzc3LmpwZWc.jpg?v=1774006284",
@@ -30307,3 +30438,4 @@ campaignTrail_temp.jet_data = [{
     }
 }
 ]
+
