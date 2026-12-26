@@ -28,7 +28,7 @@ campaignTrail_temp.temp_election_list = [
  
 RecReading = true;
  
-campaignTrail_temp.credits = "AkoBako91 with assistance from u/Bernie_El-Sayed";
+campaignTrail_temp.credits = "AkoBako91 with assistance from Bigglesuede";
  
 campaignTrail_temp.global_parameter_json = [
     {
